@@ -64,12 +64,12 @@
   "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FsM-o100w%2Fp-13.webp&w=300&x1r=0.51&x2r=0.96&y1r=0.65&y2r=0.97&s=9c2264716d23cd7d57ac245af89b0380"
  },
  {
-  "link": "/Fleggaard?publication=1NRp-JGF&offer=UTOgSV3s1rC6a7KDWhm3U",
+  "link": "/Fleggaard?publication=obDmgH5B&offer=UTM5_tvo_K1SdtZGlm4ZF",
   "price": "25",
   "currency": "DKK",
   "valid_from": "08-12-2026",
   "valid_until": "05-01-2027",
-  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F78b9054f74815181bfe981b48c879363%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F4f43fdff652ab7218db14418d9777acf%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F2606471f7edd6b4e98c3d447b223b27a%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F0d151f1eb6831c001afd8ce54d47c37e&w=300&s=0b459b098cb37e9121ad78a746236365"
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FobDmgH5B%2Fp-replacement-RP1pip2o-15.webp&w=300&x1r=0.32&x2r=0.98&y1r=0.01&y2r=0.33&s=da163da7db25eaaab392c6d2c738f856"
  },
  {
   "link": "/MENY?publication=gwtIcizj&offer=mb1CNPKOO0xMXA1IMUgSY",
@@ -136,6 +136,14 @@
   "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2Fi7NdvM%2F993e7fd4ebe94f325c6127a786d2fcbf&w=300&s=4512d9597906581796a2a9f52f79a255"
  },
  {
+  "link": "/Bilka?publication=qO4RYg7s&offer=QRdwc9LC4h__pjVILXxMF",
+  "price": "105",
+  "currency": "DKK",
+  "valid_from": "24-12-2026",
+  "valid_until": "31-12-2026",
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqO4RYg7s%2Fp-replacement-8_4sQcOl-48.webp&w=300&x1r=0.49&x2r=0.99&y1r=0.56&y2r=0.97&s=ddc4e0b5c6d3c4ffd90198c6b4b56789"
+ },
+ {
   "link": "/SPAR?publication=iO6BzBIP&offer=B4mkqUZ5GvAtVHGCQ5u9e",
   "price": "85",
   "currency": "DKK",
@@ -200,6 +208,14 @@
   "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FsM-o100w%2Fp-21.webp&w=300&x1r=0.635&x2r=0.955&y1r=0.81&y2r=0.97&s=1374c5e0305b2ffa386f3e6cc259f9fc"
  },
  {
+  "link": "/Kvickly?publication=gbn3-0pO&offer=VoewuReD1ZB8xSEWx6E9F",
+  "price": "99",
+  "currency": "DKK",
+  "valid_from": "26-12-2026",
+  "valid_until": "31-12-2026",
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2Fc1edq%2Fa3fe4c2b59b4b8ffebb16fd4d8c97778%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2Fc1edq%2Faa5a7a8f3306c095e2624477b4e7bc15%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2Fc1edq%2F2cacfee034a05aabd63c01026bf2eae9&w=300&s=20e4da201e2fa06af8ee30841ef47854"
+ },
+ {
   "link": "/Fleggaard?publication=Fy1JQPO6&offer=Z7Rs3Yqp_EuCJZuoBjueP",
   "price": "75",
   "currency": "DKK",
@@ -240,6 +256,14 @@
   "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-bumblebee%2Ffeed-images%2F2fd4b027b026b3896ca77d24223ea29e&w=300&s=b00df0e3d911c326fe0203ff262b5768"
  },
  {
+  "link": "/SuperBrugsen?publication=oSO3PUPx&offer=MpNGdPw945lthSNDqVeOZ",
+  "price": "99",
+  "currency": "DKK",
+  "valid_from": "26-12-2026",
+  "valid_until": "31-12-2026",
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F0b1e8%2Fa3fe4c2b59b4b8ffebb16fd4d8c97778%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F0b1e8%2Faa5a7a8f3306c095e2624477b4e7bc15%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F0b1e8%2F2cacfee034a05aabd63c01026bf2eae9&w=300&s=b405f891baf770633ce4a04583b5c487"
+ },
+ {
   "link": "/MENY?publication=gwtIcizj&offer=ht_pzoTeMNUSLOsZJqoZE",
   "price": "85",
   "currency": "DKK",
@@ -254,5 +278,13 @@
   "valid_from": "17-12-2026",
   "valid_until": "23-12-2026",
   "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FFUeWbVX_%2Fp-replacement-_OBreYUL-45.webp&w=300&x1r=0.281&x2r=0.992&y1r=0.342&y2r=0.742&s=bad97eddbd7210600f230c9dc4473df7"
+ },
+ {
+  "link": "/Bilka?publication=qO4RYg7s&offer=qNsUK2tvMB-sOHx20tgpu",
+  "price": "65",
+  "currency": "DKK",
+  "valid_from": "24-12-2026",
+  "valid_until": "31-12-2026",
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FqO4RYg7s%2Fp-replacement-8_4sQcOl-7.webp&w=300&x1r=0.02&x2r=0.49&y1r=0.59&y2r=0.96&s=b413047fd2ee16a75687b2082ab6b48b"
  }
 ]
