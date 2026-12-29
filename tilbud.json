@@ -1,19 +1,19 @@
 [
  {
-  "link": "/Fleggaard?publication=1NRp-JGF&offer=m7EDu8Zka__Y9jW3LD4qy",
-  "price": "16",
-  "currency": "DKK",
-  "valid_from": "08-12-2026",
-  "valid_until": "05-01-2027",
-  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F772602188d43672db4fd7291073c20a1%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2Ffa2b98e962667391d41a05b53431f5eb&w=300&s=6f9471107a9d90881cd57969a67f8dc9"
- },
- {
   "link": "/Min-Kobmand?publication=T5cew6NO&offer=o8ATEOj5qjQANE2dBncCe",
   "price": "14",
   "currency": "DKK",
   "valid_from": "26-12-2026",
   "valid_until": "31-12-2026",
   "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FT5cew6NO%2Fp-3.webp&w=300&x1r=0.51&x2r=0.94&y1r=0.14&y2r=0.55&s=8f8fb94ea888cbff542fe1017150a841"
+ },
+ {
+  "link": "/Fleggaard?publication=1NRp-JGF&offer=m7EDu8Zka__Y9jW3LD4qy",
+  "price": "16",
+  "currency": "DKK",
+  "valid_from": "08-12-2026",
+  "valid_until": "05-01-2027",
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F772602188d43672db4fd7291073c20a1%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2Ffa2b98e962667391d41a05b53431f5eb&w=300&s=6f9471107a9d90881cd57969a67f8dc9"
  },
  {
   "link": "/nemlig?publication=e4B-DKv0&offer=xYgbSOnvWUq4cYzGKv6Gv",
@@ -32,12 +32,12 @@
   "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FXu-iwtQf%2Fp-replacement-C0W3lIvu-45.webp&w=300&x1r=0.5&x2r=0.97&y1r=0.71&y2r=0.94&s=2d73b774729252d318ec1e009bab4186"
  },
  {
-  "link": "/Fleggaard?publication=1NRp-JGF&offer=UTOgSV3s1rC6a7KDWhm3U",
+  "link": "/Fleggaard?publication=obDmgH5B&offer=UTM5_tvo_K1SdtZGlm4ZF",
   "price": "25",
   "currency": "DKK",
   "valid_from": "08-12-2026",
   "valid_until": "05-01-2027",
-  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F78b9054f74815181bfe981b48c879363%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F4f43fdff652ab7218db14418d9777acf%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F2606471f7edd6b4e98c3d447b223b27a%2Cs3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fbusiness_images%2F6e09Z%2F0d151f1eb6831c001afd8ce54d47c37e&w=300&s=0b459b098cb37e9121ad78a746236365"
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FobDmgH5B%2Fp-replacement-RP1pip2o-15.webp&w=300&x1r=0.32&x2r=0.98&y1r=0.01&y2r=0.33&s=da163da7db25eaaab392c6d2c738f856"
  },
  {
   "link": "/Bilka?publication=qO4RYg7s&offer=QRdwc9LC4h__pjVILXxMF",
@@ -85,7 +85,7 @@
   "currency": "DKK",
   "valid_from": "28-10-2026",
   "valid_until": "31-12-2026",
-  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYRAxyQDx%2Fp-replacement-5vHOfdFo-34.webp&w=300&x1r=0.35&x2r=0.655&y1r=0.728&y2r=0.968&s=44ac4f1c0a7f750b66f8cefcf57ced30"
+  "image": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FYRAxyQDx%2Fp-replacement-hqpHQ6CP-32.webp&w=300&x1r=0.35&x2r=0.65&y1r=0.72&y2r=0.96&s=6d7ae8470bef3d1cd44482fbc9953f5a"
  },
  {
   "link": "/Netto?publication=Zh-f0kxa&offer=y5tlBXuCCk67mvvUuaZi3",
