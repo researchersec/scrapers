@@ -1,5 +1,31 @@
 [
  {
+  "title": "Slut med røg og snus? Nyt forslag vil gøre dit nytårsforsæt overflødigt",
+  "description": "Hvis det står til Kræftens Bekæmpelse, skal personer født i 2015 eller senere aldrig kunne købe tobak eller nikotinprodukter.",
+  "link": "https://www.dr.dk/nyheder/indland/slut-med-roeg-og-snus-nyt-forslag-vil-goere-dit-nytaarsforsaet-overfloedigt",
+  "published": "Wed, 30 Dec 2026 15:23:00 GMT",
+  "guid": "urn:dr:umbraco:article:b454cd64-7a89-402a-80ea-f47e6fb832ff",
+  "category": "No category",
+  "media_content": "https://asset.dr.dk/drdk/umbraco-images/nlfgpv1t/askebaeger.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
+ },
+ {
+  "title": "Silas tog snus i 15 år – få hans 5 gode råd til at stoppe",
+  "description": "No description",
+  "link": "https://www.dr.dk/nyheder/indland/reels/silas-tog-snus-i-15-aar-faa-hans-5-gode-raad-til-stoppe",
+  "published": "Wed, 30 Dec 2026 10:22:00 GMT",
+  "guid": "urn:dr:umbraco:reel:c385c0f0-a290-4493-b306-a8732f4218ea",
+  "category": "No category"
+ },
+ {
+  "title": "Sengekabale på presset hospital: Patienter må ligge på andre afdelinger",
+  "description": "Der er for mange patienter til for få senge på Aalborg Universitetshospital. Overbelægningen er så stor, at patienter må rykke ind på andre afdelinger.",
+  "link": "https://www.dr.dk/nyheder/indland/sengekabale-paa-presset-hospital-patienter-maa-ligge-paa-andre-afdelinger",
+  "published": "Wed, 30 Dec 2026 09:00:00 GMT",
+  "guid": "urn:dr:umbraco:article:a44b1408-dd31-4d61-b208-5aadcd8a73a3",
+  "category": "No category",
+  "media_content": "https://asset.dr.dk/drdk/umbraco-images/rocoh4jh/skaermbillede-2026-12-29-125655.png?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
+ },
+ {
   "title": "Tristan og Kasper tager snus mange gange dagligt: 'Det bliver hårdt, hvis der går et par timer uden'",
   "description": "Unge kan tage nikotin næsten overalt, uden at forældre og lærere opdager det.",
   "link": "https://www.dr.dk/nyheder/indland/tristan-og-kasper-tager-snus-mange-gange-dagligt-det-bliver-haardt-hvis-der-gaar-et-par-timer-uden",
@@ -150,111 +176,132 @@
   "media_content": "https://asset.dr.dk/drdk/umbraco-images/if0nevst/laserlys.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
  },
  {
-  "title": "De planter store træer fra 'helvedeslarvens' hjemsted, men er ikke bekymrede",
-  "description": "Der skal plantes egetræer i det centrale Aalborg. De kommer fra Fyn, hvor den omdiskuterede egeprocessionsspinder har været på spil, men kommunen frygter ikke larven.",
-  "link": "https://www.dr.dk/nyheder/indland/de-planter-store-traeer-fra-helvedeslarvens-hjemsted-men-er-ikke-bekymrede",
-  "published": "Thu, 10 Dec 2026 11:58:00 GMT",
-  "guid": "urn:dr:umbraco:article:3a4c2646-4463-4df4-9109-dac04d3cc373",
-  "category": "No category",
-  "media_content": "https://asset.dr.dk/drdk/umbraco-images/sjrpg4da/billede-traeer.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
- },
- {
-  "title": "Selvom prisen på brændstof falder, bliver det dyrere for Christian at køre på arbejde",
-  "description": "Særligt pendlere, der bor i landets yderkommuner, bliver ramt.",
-  "link": "https://www.dr.dk/nyheder/indland/selvom-prisen-paa-braendstof-falder-bliver-det-dyrere-christian-koere-paa-arbejde",
-  "published": "Wed, 09 Dec 2026 06:23:00 GMT",
-  "guid": "urn:dr:umbraco:article:eac02335-595c-4ecd-a474-24a2f904aca9",
-  "category": "No category",
-  "media_content": "https://asset.dr.dk/drdk/umbraco-images/jrxjlnay/20261204-153115-4.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
- },
- {
-  "title": "Den spolerede sommeren flere steder: Nu forbereder kommuner sig på frygtet larve",
-  "description": "Flere kommuner gør sig klar til at modtage egeprocessionsspinderlarven, selv om de ikke har haft besøg af den endnu.",
-  "link": "https://www.dr.dk/nyheder/indland/den-spolerede-sommeren-flere-steder-nu-forbereder-kommuner-sig-paa-frygtet-larve",
-  "published": "Tue, 08 Dec 2026 11:58:00 GMT",
-  "guid": "urn:dr:umbraco:article:d5f24382-75fa-4e21-92c4-a03efe3e47eb",
-  "category": "No category",
-  "media_content": "https://asset.dr.dk/drdk/umbraco-images/x4cfovk0/20250220-124255-1.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
- },
- {
-  "title": "Sejr og Silas er klar til at bygge krigsskibe",
-  "description": "<p>Svejsningen er lavet, og nu slibes den ren. Smedelærlingene Sejr Holmgang og Silas Bisgaard er i gang på Orskov Yard i Frederikshavn. Måske bygger de snart krigsskibe.</p><p>- Det er spændende. Det har jeg ikke noget imod, hvis det skulle være, fortæller Silas Bisgaard, inden hans lærlinge-kollega fortsætter:</p><p>- Der er jo ikke noget småt arbejde. Alt er stort værktøj, store maskiner, store skibe - det er dejligt. Du skal ikke bare sidde og pusse nusse med noget, smiler Sejr Holmgang.</p> <p>Begge 17-årige drenge er en del af Orskovs hold på  43 lærlinge. De er fremtiden på værftet sammen med stedets øvrige 200 timelønnede.</p><p>- Det er en god ting. Det betyder jo så, at vi har de her unge mennesker, og dem har vi jo forhåbentlig i mange år fremadrettet. Det er jo rigtigt, at hvis vi skal opruste, så er det klart, at vi får brug for flere hænder, siger Lars Fischer, der er administrerende direktør for Orskov Yard A/S.</p> <h2>Måske krigsskibe på vej</h2><p>Nu er der så måske mere arbejde på vej til lærlinge og den maritime branche i Nordjylland. </p><p>Politikerne har besluttet, at der skal bevilliges nye arktiske skibe til forsvaret. Forligskredsen bag aftalen regner også med, at skibene som minimum skal samles i Frederikshavn. Hvem der skal løse opgaven, er dog endnu ikke afgjort. </p><p>- Vi leverer allerede ret betydelige opgaver ind til Forsvaret i form af vedligeholdelsesopgaver og ombygningsopgaver. Skal man et step up, hvor man også begynder at tale nybygninger, som skal bygges her i Frederikshavn, så er det klart, at det er hele området, som man skal ind og kigge på. Hvor er det, vi får arbejdskraften fra, forklarer Lars Fischer.</p> <h2>Lærlinge, ældre og udlændinge skal hjælpe</h2><p>På Orskov Yard tror Lars Fischer på, at det godt kan lade sig gøre at skaffe arbejdskraften til at være en del af forsvarets oprustning. Hos Fagbevægelsens Hovedorganisation i Nordjylland er formand Jesper Ettrup Rasmussen enig i, at værftet nok skal finde folk. Men det bliver ikke nemt.</p><p>- Vi har en ekstra udfordring i Nordjylland. Jeg tror, vi skal kigge hinanden i øjnene og tage det her alvorligt, siger han, og henviser til tal, der viser, at Nordjylland kommer til at mangle 5,2 procent af arbejdsstyrken om 5 år. </p><p>I resten af landet er det tal kun 2,7 procent.</p> <p>Ifølge Fagbevægelsens Hovedorganisation  er der 11.000 unge mellem 15 og 29 år uden arbejde i Nordjylland. Derudover bliver der brug for udenlandsk arbejdskraft og for at holde fast i den ældre generation.</p><p>- Jeg tror, vi skal kigge hinanden i øjnene og tage det her alvorligt. Hvis vi sætter os ned og kigger på tallene, så tror jeg faktisk, at de (virksomhederne, red.) nok skal løfte en opgave, men vi skal til at igang, påpeger Jesper Ettrup Rasmussen.</p><p>Sejr Holmgang og Silas Bisgaard kom til Frederikshavn og fik læreplads efter blot en uges praktik på Orskov. De blev en del af virksomhedens positive lærlingestatistik. Og de er ikke i tvivl om, at skibsbyggerier noget for dem.</p><p>- Jeg skal i hvert fald være her i lang tid, men om det bliver for evigt, det ved jeg ikke endnu, siger Sejr Holmgang.</p>",
-  "link": "https://www.tv2nord.dk/frederikshavn/sejr-og-silas-er-klar-til-at-bygge-krigsskibe-17a54",
-  "published": "Wed, 30 Dec 26 08:00:00 +0100",
-  "guid": "https://www.tv2nord.dk/frederikshavn/sejr-og-silas-er-klar-til-at-bygge-krigsskibe-17a54",
+  "title": "Stol driller trafikken på E45",
+  "description": "<p>Bilister på E45 mellem Flauenskjold og Sæby S. i nordgående retning skal i øjeblikket passe på.</p><p>Der ligger nemlig en stol i højre spor på strækningen. </p><p>Det skriver Vejdirektoratet på deres <a href=\"https://trafikkort.vejdirektoratet.dk/index.html\">trafikkort</a>. </p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/frederikshavn/stol-driller-trafikken-pa-e45-37485",
+  "published": "Wed, 30 Dec 26 13:58:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/frederikshavn/stol-driller-trafikken-pa-e45-37485",
   "category": "No category"
  },
  {
-  "title": "En dag med lidt af hvert: Sol, skyer og regnbyger i vente",
-  "description": "<p>Nordjyderne kan se frem til en onsdag med lidt af hvert på vejrfronten.</p><p>Dagen byder på skiftende skydække og regnbyger, der trækker ind fra sydvest. Bygerne bliver dog forholdsvis kortvarige og kan vare omkring ti minutter, inden det igen klarer op.</p><p>Temperaturen kommer til at ligge mellem tre og syv grader i løbet af dagen.</p><p>Også i eftermiddagstimerne kan der komme enkelte regnbyger, men der bliver samtidig mulighed for at få solen at se. Er man heldig, kan der endda dukke en regnbue op.</p><p>Hen mod aftenen bliver der færre byger, mens temperaturen holder sig omkring fire grader.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/nordjylland/kolig-start-pa-dagen-men-temperaturen-stiger-17763",
-  "published": "Wed, 30 Dec 26 07:15:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/nordjylland/kolig-start-pa-dagen-men-temperaturen-stiger-17763",
+  "title": "Fremmed dame skubbede til handicappet søns gåvogn",
+  "description": "<p>Treårige Marius var optaget af løverne, der skulle have mad.</p><p>Sammen med sin familie stod han ved løveanlægget i Aalborg Zoo, hvor mange andre gæster også havde samlet sig.</p><p>En ældre kvinde kom gående gennem menneskemængden og skulle forbi familien. Men i stedet for at spørge, om de ville flytte sig, begyndte hun ifølge Marius&#039; mor, Enya Andrea Bønk Christensen, at skubbe til sønnens gåvogn.</p> <p>Samtidig vrissede kvinden, at familien skulle flytte sig.</p><p>Marius har cerebral parese efter en hjerneskade, han fik under fødslen. Gåvognen er derfor et afgørende hjælpemiddel, der gør det muligt for ham at bevæge sig rundt.</p><p>- Jeg bliver så overrasket i momentet, at jeg bliver helt paf. Jeg har en forventning om, at sådan taler vi ikke til hinanden, fortæller Enya Andrea Bønk Christensen.</p><p>En anden kvinde, der stod ved siden af familien, reagerede også på situationen.</p><p>- Hun sagde: &quot;Bas dog ned, vi skal alle sammen være her.&quot;</p><h2>Gåvognen er hans ben</h2><p>Gåvognen er lavet af metal og er ret tung. Enya holdt fast i den, da kvinden skubbede til den.</p><p>- Hvis ikke jeg holdt ved den, så tror jeg, den kunne have ramt et barn.</p><p>Enya Andrea Bønk Christensen understreger, at hun godt er klar over, at sønnens gåvogn fylder, og familien selvfølgelig flytter sig, hvis andre skal forbi.</p><p>Men hun forstår ikke, hvorfor kvinden ikke bare spurgte pænt.</p><p>- Jeg kan ikke gennemskue, hvad vi skulle have gjort anderledes. Vi står bare og ser på løverne som enhver anden familie, lyder det.</p> <h2>Bekymret for synet på mennesker med handicap</h2><p>Enya Andrea Bønk Christensen har også to andre børn på henholdsvis fire måneder og syv år. De har ikke et handicap.</p><p>Når familien er ude sammen, oplever hun generelt, at folk er søde over for Marius, og at mange er søde og smiler til familien.</p><p>Men episoden i zoo har alligevel sat nogle tanker i gang hos hende. Hun er bekymret for, hvordan mennesker med handicap bliver betragtet og mødt i samfundet.</p><p>- Det signalerer, at mit barn ikke er ligeså meget værd som de andre. Det rammer mig bare rigtig meget, siger hun.</p><h2>Vil vise hverdagen med handicap</h2><p>Efter episoden valgte Enya at dele sin oplevelse på <a href=\"https://www.instagram.com/reel/Dhfld9Vq_4t/\">Instagram.</a> På sin profil deler hun, hvordan hverdagen ser ud for en familie med handicap. </p><p>- Jeg vil gerne bruge min Instagram til at vise folk, at der findes folk som min søn.</p><p>Opslaget om oplevelsen i Aalborg Zoo har fået mange reaktioner. Langt de fleste har været positive, fortæller Enya Andrea Bønk Christensen.</p><p>Flere af kommentarerne har dog overrasket hende. Nogle har blandt andet skrevet, at hun burde have givet kvinden igen.</p><p>Men det er ikke den reaktion, Enya Andrea Bønk Christensen ønsker at skabe.</p><p>- Så ville jeg jo ikke have været meget bedre selv, lyder det.</p>",
+  "link": "https://www.tv2nord.dk/aalborg/fremmed-dame-skubbede-til-handicappet-sons-gavogn-31cf6",
+  "published": "Wed, 30 Dec 26 13:33:00 +0100",
+  "guid": "https://www.tv2nord.dk/aalborg/fremmed-dame-skubbede-til-handicappet-sons-gavogn-31cf6",
   "category": "No category"
  },
  {
-  "title": "Dagen står stadig mejslet i Kenneths hukommelse",
-  "description": "<p>Det var sikkert ikke noget, ret mange nordjyder tænkte over, da kalenderen i efteråret 2026 nåede til den 26. september.</p><p>Men for Kenneth Toft-Hansen er det en dato, som nok altid vil stå mejslet i hukommelsen.</p><p>Og med god grund.</p><p>For det var natten til den 26. september 2016, at Svinkløv Badehotel blev flammernes bytte. </p><p><em>Se programmet &#039;Året ifølge&#039; her. Artiklen fortsætter under videoen.</em></p> <p>- At sige det ikke fylder, når vi nærmer os september måned, det vil simpelthen ikke være rigtigt, konstaterer den nordjyske kok og forpagter af Svinkløv Badehotel.</p><p>Kenneth Toft-Hansen og hans kone Louise Toft-Hansen kunne dengang i 2016 blot se magtesløse til, mens hotellet på få timer blev forvandlet til en brandtomt.</p><p>- Vi glemmer det aldrig, og der vil altid være en tid før og efter branden i mit liv. Sådan vil det være. Og sådan tror jeg også, at det skal være, fortæller Kenneth Toft-Hansen.</p> <p>10-året for branden på det ikoniske badehotel er et af de emner, som kokken berører i programmet &#039;Året ifølge&#039;, hvor han ser tilbage på 2026.</p><p>Et år, hvor datoen 26. september altså endnu en gang spøgte i baghovedet, da efterårets farver begyndte at kunne anes på træerne.</p><p>- Når vi går ind i september måned, er det altid en speciel årstid for mig. Derude (ved Svinkløv, red.) begynder nætterne at blive rigtig mørke, og jeg kan tydeligt huske fra den aften, hvor mørkt det var. Jeg er heller ikke så vild med, når jeg pludselig kan dufte en eller anden fjern skorsten, fortæller Kenneth Toft-Hansen.</p><p>- Men når jeg så sidder inde på det lille kontor og kigger ud over Vesterhavet, så er jeg både stolt og rørt over, hvor hotellet er i dag.</p><h2>Sommerminder og gode stunder</h2><p>Som bekendt gik der knap tre år efter den altødelæggende brand, inden det karakteristiske badehotel i foråret 2019 atter kunne slå dørene op ved bredden af Vesterhavet.</p> <p>- I dag er branden en del af historien om hotellet. Til gengæld har vi fået et smukt træhus, der er bygget efter moderne standarder og som igen er blevet det fyrtårn, som det altid har været for Nordjylland, konstaterer Kenneth Toft-Hansen.</p><p>Siden 2015 har Svinkløv Badehotel været ejet af en fond, og lige så længe har Kenneth Toft-Hansen og hans hustru stået for driften af hotellet.</p><p>- Svinkløv er et hus, som er skabt til sommerminder og gode stunder. Så jeg er glad for, at det i dag måske står stærkere end nogensinde. Og jeg er fyldt med taknemmelighed over den opbakning, som folk viser os hvert eneste år, lyder det fra Kenneth Toft-Hansen.</p><p><em>Se &#039;Året ifølge&#039; på <a href=\"https://www.tv2nord.dk/play\">tv2nord.dk/plaý</a>, på TV2 Nords <a href=\"https://www.youtube.com/@TV2Nordvideo\">YouTube-kanal</a> eller på TV 2 Play.</em></p>",
-  "link": "https://www.tv2nord.dk/jammerbugt/dagen-star-stadig-mejslet-i-kenneths-hukommelse-95fb8",
-  "published": "Wed, 30 Dec 26 07:00:00 +0100",
-  "guid": "https://www.tv2nord.dk/jammerbugt/dagen-star-stadig-mejslet-i-kenneths-hukommelse-95fb8",
+  "title": "Svejsede på veteranbil - pludselig brød den i brand",
+  "description": "<p>Nordjyllands Beredskab har onsdag eftermiddag været til stede i en industrihal i det tidligere mejeri i Ranum, hvor en ældre herre havde en uheld, da han svejsede en veteranbil.</p><p>Her opdagede manden, at der pludselig var ild i kabinen på bilen, som udbrændte, og han kontaktede Nordjyllands Beredskab. </p><p>- I hallen befandt sig også en elbil og flere andre veteranbiler. Så det var vi bange for, at ilden ville sprede sig til dem. Men da vi ankommer får vi bugt med ilden, slukket den ned og så spreder den sig ikke yderligere. Den (ilden, red.) var så småt ved at gnave i tagkonstruktionen, så den var vi lige oppe og sikre, fortæller Anders Brosbøl, der er indsatsleder.</p><p>Derfor har Nordjyllands Beredskab også forladt stedet igen, efter de fik trykket røgen ud af bygningen, efter røgen havde spredt sig til resten af det tidligere mejeri.</p><p>I alt var de 13 mand plus indsatslederen og fem køretøjer, der arbejdede på branden.</p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/vesthimmerland/beredskab-i-aktion-bil-braender-i-hal-hos-industrivirksomhed-005d8",
+  "published": "Wed, 30 Dec 26 13:09:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/vesthimmerland/beredskab-i-aktion-bil-braender-i-hal-hos-industrivirksomhed-005d8",
   "category": "No category"
  },
  {
-  "title": "Ny lydteknologi kan holde ulve væk fra får",
-  "description": "<p>Ejnar Siig Christensen har omkring 1500 får og lam rundt omkring i det nordjyske. Får og lam som plejer naturen ved blandt andet at græsse hos landmænd, men også i Aalborg Kommune hvor de spiser den giftige plante Bjørneklo.</p><p>For tiden går omkring 300 af dem og græsser på en 50 hektar stor mark ved Klarup. Ligesom mange andre fåreholdere har han ulvesikret hegn - omkring tre og en halv kilometer alene i Klarup. </p><p>Hegnet har dog ikke forhindret ulve i ad flere omgange komme ind til hans får.</p><p>- Ved os har det typisk været seks til otte får, hvor halvdelen er dræbt i angrebet, mens den anden halvdel er skambidt, og så skal aflives, fortæller Ejnar Siig Christensen.</p><p>Derfor vækker en ny lydteknologi, der kan holde ulve væk fra fåreflokke en vis optimisme hos den nordjyske fåreholder.</p><p>Teknologien er helt konkret et halsbånd, der kan sættes på et får eller en ged. Halsbåndet sender derefter højfrekvente lyde ud, som kun kan høres af ulve, og som skal være med til at afskrække ulven fra at angribe.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/aalborg/ny-lydteknologi-kan-holde-ulve-vaek-fra-far-7df41",
-  "published": "Wed, 30 Dec 26 06:05:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/aalborg/ny-lydteknologi-kan-holde-ulve-vaek-fra-far-7df41",
+  "title": "Ehlers i ny storsejr",
+  "description": "<p>Natten til onsdag kom Ehlers på tavlen to gange, da Carolina Hurricanes hentede en ny jule-storsejr.</p><p>Denne gang var det Pittsburgh Penguins, som hjemme fik en ordentlig sæk på 4-7. Dermed har Carolina vundet tre kampe på fire dage mellem jul og nytår og scoret hele 21 mål. </p><p>Det var i øvrigt også anden gang på de fire dage, at det var netop Pittsburgh, der fik store klø. De to hold mødtes også 27. december med resultatet 8-2. </p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/aalborg/ehlers-i-ny-storsejr-fe168",
+  "published": "Wed, 30 Dec 26 13:07:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/aalborg/ehlers-i-ny-storsejr-fe168",
   "category": "No category"
  },
  {
-  "title": "Lade overtændt ved Hobro: Tre grise reddet ud af flammerne",
-  "description": "<p>En lade på Stenstrupvej ved Hobro stod tidligt onsdag morgen i flammer.</p><p>Nordjyllands Politi modtog anmeldelsen klokken 04.37, og da brandvæsnet nåede frem, var laden overtændt.</p><p>Ifølge vagtchef ved Nordjyllands Politi, Michael Mow, befandt der sig tre grise i laden. Alle tre blev reddet ud, og ingen personer var i fare.</p><p>Politiet mistænker, at branden er opstået i forbindelse med et fyr, der stod i laden.</p><p>Ni brandfolk, fire køretøjer og en indsatsleder blev sendt til stedet. Klokken 05.59 oplyste Nordjyllands Beredskab, at branden var slukket.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/mariagerfjord/flammer-i-lade-ved-hobro-ni-brandfolk-rykkede-ud-35b35",
-  "published": "Wed, 30 Dec 26 06:01:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/mariagerfjord/flammer-i-lade-ved-hobro-ni-brandfolk-rykkede-ud-35b35",
+  "title": "AaB opsiger kontrakt med Bjarne Pudel",
+  "description": "<p>Bjarne Pudel forlader AaB før tid, selvom han oprindeligt havde kontrakt frem til sommeren 2028.</p><p>Det oplyser klubben i en pressemeddelelse.</p><p>Ifølge AaB&#039;s sportschef, John Møller, skyldes beslutningen blandt andet en alvorlig skade, som Pudel pådrog sig i august 2025, samt den hårde konkurrence i midterforsvaret.</p><p>- Derfor skal Bjarne et sted hen, hvor han kan få kickstartet sin karriere, og vi ønsker ham alt det bedste i denne proces, siger John Møller.</p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/aalborg/aab-opsiger-kontrakt-med-bjarne-pudel-b3a96",
+  "published": "Wed, 30 Dec 26 12:43:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/aalborg/aab-opsiger-kontrakt-med-bjarne-pudel-b3a96",
   "category": "No category"
  },
  {
-  "title": "Ejnars får er blevet angrebet igen og igen: Nu sætter han sin lid til ny teknologi",
-  "description": "<p>Ejnar Siig Christensen har omkring 1500 får og lam rundt omkring i det nordjyske. Får og lam som plejer naturen ved blandt andet at græsse hos landmænd, men også i Aalborg Kommune hvor de spiser den giftige plante Bjørneklo.</p><p>For tiden går omkring 300 af dem og græsser på en 50 hektar stor mark ved Klarup. Ligesom mange andre fåreholdere har han ulvesikret hegn - omkring tre og en halv kilometer alene i Klarup. </p><p>Hegnet har dog ikke forhindret ulve i ad flere omgange komme ind til hans får.</p><p>- Ved os har det typisk været seks til otte får, hvor halvdelen er dræbt i angrebet, mens den anden halvdel er skambidt, og så skal aflives, fortæller Ejnar Siig Christensen.</p><p>Efter et ulveangreb kan Ejnar Siig Christensen godt finde på at campere ude blandt fårene i et par dage. Men ulven har allerede lært, at den efter et par dage kan forsøge sig igen - uden menneskelig indblanding.</p><p>Derfor vækker en ny lydteknologi, der kan holde ulve væk fra fåreflokke en vis optimisme hos den nordjyske fåreholder.</p><p>- Vi er villige til at gøre alt for at beskytte vores dyr mod ulveangreb, for hvis det viser sig, at det virker, så hellere komme i gang i dag end i morgen.</p> <h2>Effektiv afskrækker</h2><p>Teknologien er helt konkret et halsbånd, der kan sættes på et får eller en ged. Halsbåndet sender derefter højfrekvente lyde ud, som kun kan høres af ulve, og som skal være med til at afskrække ulven fra at angribe.</p><p>Det er forskere fra Aalborg Universitet, der sammen med italienske forskere samarbejder om projektet. Idéen kommer fra en gammel metode, man længe har brugt i Italien: Sækkepiben.</p><p>- Man har brugt den dels for at holde flokken samlet, men også for at holde eventuelle rovdyr væk. Så det er en gammel metode, forklarer Sussie Pagh, der er seniorforsker ved Institut for kemi- og biovidenskab på Aalborg Universitet.</p> <p>I Italien har man allerede kørt et forsøg med halsbåndet i et område, hvor ulveangreb ofte foregår. Her havde man tre gedeflokke. Èn med blot en hyrde, en anden med en hyrde og en hund, mens den tredje udover hyrden og hunden havde halsbåndet. </p><p>Over en sommer blev første gruppe ramt af 72 angreb, den anden af 53. Og den sidste gruppe var helt fri for ulveangreb.</p><p>Men gruppen med halsbåndet var ikke blot fri for ulveangreb, fårene producerede også 15 procent mere mælk. Men det er dog stadig tidligt at sende halsbåndet ud til de danske fåreholdere, fortæller Sussie Pagh.</p><p>- Der vil være en rum tid, hvor det virker, og så kan man i nogle tilfælde se en tilvænning til lyden, så den ikke forbindes med ubehag eller frygt. Og der har vi nogle metoder, som vi gerne vil prøve af først.</p><h2>Ingen lektioner</h2><p>Når og hvis halsbåndet en gang bliver udrullet, så stiller Ejnar Siig Christensen gerne sine får til rådighed - også selvom han ikke tror, at halsbåndet selv kan afskrække ulvene.</p><p>-  Men det kunne være et af de værktøjer vi bruger sammen med ulvehegn og med lys og andre effekter, så vi kan reducere antallet af angreb.</p><p>Sækkepibemusik kommer Ejnar Siig Christensens får - og ulvene - dog ikke til at nyde.</p><p>- Jeg tror ikke, der er så mange skotter i området, og jeg tror ikke, selv jeg har mod på at starte med at øve mig med sækkepiber. Men jeg kan sagtens forestille mig, at de ville have en effekt, lyder det fra fåreholderen.</p>",
-  "link": "https://www.tv2nord.dk/aalborg/nu-haber-han-ny-teknologi-kan-beskytte-dem-108eb",
-  "published": "Wed, 30 Dec 26 06:00:00 +0100",
-  "guid": "https://www.tv2nord.dk/aalborg/nu-haber-han-ny-teknologi-kan-beskytte-dem-108eb",
+  "title": "AaB ophæver kontrakt med endnu en forsvarsspiller",
+  "description": "<p>Bjarne Pudel forlader AaB før tid, selvom han oprindeligt havde kontrakt frem til sommeren 2028.</p><p>Det oplyser klubben i en pressemeddelelse.</p><p>Ifølge AaB&#039;s sportschef, John Møller, skyldes beslutningen blandt andet en alvorlig skade, som Pudel pådrog sig i august 2025, samt den hårde konkurrence i midterforsvaret.</p><p>- Derfor skal Bjarne et sted hen, hvor han kan få kickstartet sin karriere, og vi ønsker ham alt det bedste i denne proces, siger John Møller.</p><h2>Endnu et farvel</h2><p>Det er under et døgn siden, at AaB meldte ud, at samarbejdet med Cornelius Olsson stoppede.</p> <p>Bjarne Pudel kom til AaB fra Borussia Dortmund i juli 2024 og nåede at spille 31 officielle kampe og score ét mål for klubben.</p><p>Han takker samtidig fansene for deres opbakning gennem sin tid i Aalborg.</p>",
+  "link": "https://www.tv2nord.dk/aalborg/aab-ophaever-kontrakt-med-endnu-en-forsvarsspiller-62e31",
+  "published": "Wed, 30 Dec 26 12:29:00 +0100",
+  "guid": "https://www.tv2nord.dk/aalborg/aab-ophaever-kontrakt-med-endnu-en-forsvarsspiller-62e31",
   "category": "No category"
  },
  {
-  "title": "Nu kan udsatte borgere søge ly for vintervejret",
-  "description": "<p>For mange kan en simpel skydedør lyde som en meget lille ting.</p><p>Men for en række borgere i Frederikshavn gør den en kæmpe forskel.</p><p>De har nemlig fået mulighed for at lukke døren til det skur, der fungerer som mødested for nogle af byens mest udsatte borgere. Her kan de nu sidde i læ for regn, vind og sne, når vintervejret for alvor melder sin ankomst.</p><p>Og det er blandt andet købere af en fotokalender, der har gjort det muligt.</p><p>I efteråret 2025 blev kalenderen <a href=\"https://www.frivilligcenterfrederikshavn.dk/om-os/fra-skygge-til-lys-ny\"><em>Fra Skygge til Lys</em></a> solgt med billeder fra en fotoudstilling, der blev til i forbindelse med Socialmødet 2025.</p><p>En del af indtægterne fra salget er nu gået til en ny skydedør i skuret bag REMA 1000 i Frederikshavn.</p><p>For brugerne af skuret har det været en kærkommen overraskelse.</p><p>Anja og Peter, der begge kommer i skuret, fortæller, at de blev både glade og overraskede, da de opdagede, at der var kommet en dør.</p><p>De har begge et hjem, de kan søge tilbage til, når vejret bliver for dårligt. Men sådan er det langt fra for alle, der bruger skuret.</p> <h2>Et mødested med stor betydning</h2><p>Fotokalenderen er blevet til på baggrund af et samarbejde mellem Frivilligcenter Frederikshavn og Udsatterådet i Frederikshavn Kommune.</p><p>Med fotoprojektet var ønsket at give mennesker i udsatte positioner mulighed for selv at fortælle deres historier gennem billeder. De blev ikke bedt om at fotografere det svære i deres liv, men det der er vigtigt for dem.</p><p>Flere af billederne fortæller netop historien om fællesskabet blandt brugerne af skuret og betydningen af det lille mødested.</p><p>Og det var derfor oplagt at lade en del af pengene fra kalendersalget gå til netop dem.</p><p>- Vi vil rigtig gerne bruge pengene fra kalendersalget på noget, der kan gøre en forskel for nogle af vores mest udsatte borgere. Brugerne af skuret havde et ønske om en skydedør, og her synes vi, at pengene kommer rigtig godt til deres ret, siger Mette Byrgesen Jensen, der er daglig leder af Frivilligcenter Frederikshavn.</p><p>Hun peger på, at skuret er et vigtigt samlingspunkt for nogle af byens mest udsatte borgere.</p><p>- Når skuret er det mødested, vi tilbyder nogle af vores allermest udsatte borgere, så synes vi også, at der som minimum skal være en dør, de kan lukke, nu hvor vinteren er kommet.</p><p>Det er EN-Byg ApS, der har stået for at lave skydedøren.</p>",
-  "link": "https://www.tv2nord.dk/frederikshavn/nu-kan-udsatte-borgere-soge-ly-for-vintervejret-6fbae",
-  "published": "Tue, 29 Dec 26 22:30:00 +0100",
-  "guid": "https://www.tv2nord.dk/frederikshavn/nu-kan-udsatte-borgere-soge-ly-for-vintervejret-6fbae",
+  "title": "- Det er traumatisk og træls",
+  "description": "<p>Siden juleaftensdag har Lone Høst brugt de fleste af døgnets timer ude i sin stald.</p><p>Her har hun taget sig af sin islandske hest, der hed Jon Arne, som ikke har kunnet stå oprejst, siden Lone Høst blev mødt af et syn, der tydede på en form for angreb ude på marken, hvor hun har sine heste gående.</p> <p>Tirsdag aften omkring klokken 20.15 døde hesten.</p><p>- Den gav den op og kunne ikke mere, siger Lone Høst. </p><p>Da Lone Høst 24. december kom ud på marken lå hendes udlejers hest død med tydelige skader, mens hendes egen hest, der stod i en udeboks, stadig var i live, men tydeligt påvirket af situationen.</p> <p>- Den (den døde hest red.) havde fået rykket hele tissemanden ud af bugen. Og var blevet bidt i halen, fortalte Lone Høst fra landsbyen Skovstrup til TV2 Nord.</p><h2>Nyreproblemer</h2><p>Hun mener, at hesten, som overlevede, har fået nyreslag, som følge af chokket efter angrebet, og derfor ikke har kunnet stå på sine ben.</p><p>- Det får de af chok, og så syrer musklerne til, siger Lone Høst.</p><p>Hesten har konstant haft selskab indtil sin død, fortæller Lone Høst.</p><p>- Vi har været der 24/7, og vi har sovet i stalden og gjort det, vi kunne. Man kan ikke transportere sådan en hest, det dør den af.</p> <p>De har givet den en masse væske og vendt den, da den kunne risikere at få skader af at ligge for længe samt problemer med vejrtrækningen, fortæller hun.</p><p>- De 20-30 liter væske har ikke været nok. Det er traumatisk og træls, siger Lone Høst.</p><h2>Grædende børn</h2><p>De to afdøde heste har betydet meget for mange af de børn, der kommer og rider ude hos Lone Høst, fortæller hun.</p><p>Flere er rystede efter hændelsen.</p><p>- Jeg har haft en masse grædende børn herude. Nogle af dem har været ude at sige godnat til de to heste hele deres liv hver eneste aften, folk er kommet med mad og børn har lavet tegninger og små figurer, siger hun.</p> <p>- Vi er knuste over det, siger Lone Høst.</p><h2>Ulveangreb?</h2><p>Lone Høst venter fortsat på svar fra en DNA-test, der er lavet efter angrebet juleaftensdag.</p><p>Hun formoder, at der er tale om et ulveangreb.</p><p>Ellers mener hun, at den eneste anden mulighed kan være, at et menneske står bag angrebet. Men det vurderer hun som usandsynligt. </p><p>- Hesten skal jo bedøves så, og det kan man ikke bare lige med sådan en stor hest, siger hun.</p> <p>Lone Høst fortæller, at hun har set en ulv på sin adresse flere gange.</p><p>Hun har ikke råd til ulvesikret hegn og mener i stedet, at ulvene bør gå indenfor lukkede naturarealer. </p><p>- Hvis jeg skulle hegne alt det jord ind, jeg har, så ville jeg skyde på, at det ville koste mig i nærheden af to millioner. Det kommer aldrig til at ske for egen regning, siger hun.</p><p>Mens hun afventer svaret på DNA-testen, tager hun ingen chancer i forhold til sine resterende heste.</p><p>- Vi flytter nogle heste hen, hvor de kan være i en helt lukket stald. De skal bare ikke gå der nu, for de er i risikogruppen, der er jo rigtig rigtig meget på spil her. </p>",
+  "link": "https://www.tv2nord.dk/aalborg/lone-har-mistet-hest-8f4bd",
+  "published": "Wed, 30 Dec 26 10:42:00 +0100",
+  "guid": "https://www.tv2nord.dk/aalborg/lone-har-mistet-hest-8f4bd",
   "category": "No category"
  },
  {
-  "title": "Ikonisk pub lukker ned",
-  "description": "<p>Hvis du havde planer om en tørlagt januar, så er det din heldige dag.</p><p>For den ikoniske bar på hjørnet af Toldbod Plads, John Bull, lukker.</p><p>Den engelskinspireret pub lukker de første tre uger af det nye år for at blive renoveret. Det skriver de i et opslag på <a href=\"https://www.facebook.com/johnbullpubaalborg/posts/pfbid03tman5moRS1GsAcH3AMQudVAiwamMNu7wDsQeyy8NB6HLb2FPXt7hs4WrZJNy96Nl\">Facebook</a>.</p><p>Skal man forbi til en nytårsøl skal man til gengæld få fart i skoene, for baren har ikke bestilt nye varer hjem.</p><p>- God øl skal ikke gå til spilde. Derfor kan der de næste par dage være nogle øl, vi ikke har på lager, lyder det.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/aalborg/ikonisk-pub-lukker-ned-1ab5a",
-  "published": "Tue, 29 Dec 26 21:05:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/aalborg/ikonisk-pub-lukker-ned-1ab5a",
+  "title": "Vrede over USA's angreb: Nu varsles demonstration i nordjysk by",
+  "description": "<p>Onsdag eftermiddag bliver der demonstreret mod USA&#039;s militære angreb på Cuba i Aalborg.</p><p>Det er Dansk Cubansk Forening i Aalborg, der inviterer til demonstration klokken 14 på Gabels Torv.</p><p>Foreningen mener, at USA&#039;s angreb er et brud på folkeretten, og at det bør være op til det cubanske folk selv at bestemme landets fremtid uden indblanding udefra.</p><p>Demonstrationen foregår under slagorderne &#039;Hænderne væk fra Cuba&#039; og &#039;Cuba Si Yankee No&#039;. Sidstnævnte kan oversættes til: &#039;Ja til Cuba, nej til yankee’er&#039;.</p><p>Flere organisationer bakker ifølge arrangørerne op om demonstrationen.</p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/aalborg/vrede-over-usas-angreb-nu-varsles-demonstration-i-nordjysk-by-a7d8a",
+  "published": "Wed, 30 Dec 26 10:36:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/aalborg/vrede-over-usas-angreb-nu-varsles-demonstration-i-nordjysk-by-a7d8a",
   "category": "No category"
  },
  {
-  "title": "Vendsyssel FF henter norsk forsvarsklippe",
-  "description": "<p>Vendsyssel FF har skrevet kontrakt med den 30-årige norske forsvarsspiller Markus Nakkim. </p><p>Markus Nakkim har tidligere spillet i flere norske klubber. Heriblandt Vålerenga, Viking og HamKam, hvor han har spillet mere end 90 kamoe i den bedste række.</p><p>- Jeg føler selv, at jeg har prøvet en hel del som spiller, og er sikker på at jeg kan bidrage med mine spiller- og ledermæssige evner på banen, siger han.</p><p>Markus Nakkim tilslutter sig truppen i januar og er fjerde tilgang til klubben før transfervinduets åbning.</p><p>Vi er meget tilfreds med at kunne tiltrække en kapacitet som Markus, der selv har udvist et stort ønske om at vælge Vendsyssel FF til, og det er det vigtigste parameter, når vi taler rekruttering af spillere, lyder det fra sportschef Michael Larsen.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/hjoerring/vendsyssel-ff-henter-norsk-forsvarsklippe-9e1a5",
-  "published": "Tue, 29 Dec 26 20:44:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/hjoerring/vendsyssel-ff-henter-norsk-forsvarsklippe-9e1a5",
+  "title": "Ny storsejr: Vanvittig jul for Nikolaj Ehlers",
+  "description": "<p>Natten til onsdag kom Ehlers på tavlen to gange, da Carolina Hurricanes hentede en ny jule-storsejr.</p><p>Denne gang var det Pittsburgh Penguins, som hjemme fik en ordentlig sæk på 4-7. Dermed har Carolina vundet tre kampe på fire dage mellem jul og nytår og scoret hele 21 mål. </p><p>Det var i øvrigt også anden gang på de fire dage, at det var netop Pittsburgh, der fik store klø. De to hold mødtes også 27. december med resultatet 8-2. </p><h2>Ét mål og fire assists</h2><p>Nikolaj Ehlers har bidraget flittigt til underholdningen og har i de tre målrige julekampe noteret sig for ét mål og fire assists. </p><p>Det sender nordjyden op som den femte mest scorende spiller hos Carolina Hurricanes i denne sæson. </p><p>Natten til onsdag var Nikolaj Ehlers involveret i målene til henholdsvis 1-3 og 7-2 og i begge tilfælde serverede han pucken for Seth Jarvis, som kunne score til henholdvis 1-3 i 1. periode og slutresultatet 4-7 sidst i 3. periode. </p><h2>I kamp nytårsaften</h2><p>Nikolaj Ehlers skal på isen igen nytårsaften klokken 20 dansk tid. Det sker ude mod Detroit Red Wings, der ligger i bunden af Øst Konferencen, så Carolina Hurricanes bør være favoritter til at tage fire på stribe mellem jul og nytår. </p>",
+  "link": "https://www.tv2nord.dk/frederikshavn/ny-storsejr-vanvittig-jul-for-nikolaj-ehlers-e6632",
+  "published": "Wed, 30 Dec 26 10:14:00 +0100",
+  "guid": "https://www.tv2nord.dk/frederikshavn/ny-storsejr-vanvittig-jul-for-nikolaj-ehlers-e6632",
   "category": "No category"
  },
  {
-  "title": "Ild i badeværelsestag udløste udrykning til brand i villahus",
-  "description": "<p>Nordjyllands Beredskab er klokken 18.40 kørt til en bygningsbrand på Istedvej i Øster Brønderslev.</p><p>Tre køretøjer og syv brandfolk samt en indsatsleder er på stedet.</p><p>Lars Hessellund fra Nordjyllands Beredskab fortæller, at der er brudt ild i taget på badeværelset i en parcelvilla.</p><p>Beboerne var hjemme, da branden brud ud, men der er ikke sket nogen personskade.</p><p>Lars Hessellund fortæller, at man hurtigt fik kontrol over ilden, og at man nu arbejder på at grave isoleringsmateriale ud for at sikre sig, at branden ikke spreder sig yderligt.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/broenderslev/ild-i-badevaerelsestag-udloste-udrykning-til-brand-i-villahus-1b2b6",
-  "published": "Tue, 29 Dec 26 19:57:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/broenderslev/ild-i-badevaerelsestag-udloste-udrykning-til-brand-i-villahus-1b2b6",
+  "title": "Særligt øjeblik fik Angora-profil hjem",
+  "description": "<p>En nytårsaften i Los Angeles for tre år siden gik det op for Rune Tolsgaard, at han ikke længere befandt sig det rette sted.</p><p>Da DR’s Pigekor sang &#039;I Danmark er jeg født&#039; satte det tankerne i gang.</p><p>- Man skal prøve at tilpasse sig kulturen i det land, man kommer til, så jeg skulle til at være amerikaner. Jeg forsøgte, men på et tidspunkt måtte jeg sige, at jeg er dansker, forklarer komiker og skuespiller Rune Tolsgaard.</p> <p>I 2013 besluttede han sig for at sige farvel til livet i den danske mediebranche. Herefter blev det til flere år som billedkunstner i Berlin og som turnerende kunstner i USA, hvor han skrev humoristiske sange på engelsk.</p><p>I dag er L.A. byttet ud med Sønder Thise i Nordsalling.</p><p>- Det er en oplevelse af at have været på en meget lang rejse, som nu er slut. På mange måder har det været fedt, men det er virkelig også fedt at komme hjem igen.</p><p>Som 19-årig forlod Rune Tolsgaard Glyngøre, hvor han er vokset op, for at jagte en karriere i København. Her blev han del af DR’s ungdomsafdeling, hvor han først slog igennem med &#039;Svinene” og senere ”Drengene fra Angora” med kendte karakterer som for eksempel Team Easy On&#039;s sportschef Henning Primdahl.</p> <h2>Nye rolle i vente</h2><p>Når et nyt skoleår begynder i sommeren 2027, betyder det også starten på en ny rolle for Rune Tolsgaard. For tre måneder siden lagde han en uopfordret ansøgning hos Morsø Gymnasium, og nu er det netop blevet annonceret, at komikeren skal stå i spidsen for et nyt TV- og Filmakademi.</p><p>- Det bliver en kreativ legeplads, fortæller han.</p><p>Uddannelsen kommer til at bestå af et forløb på to år med undervisning fire timer om ugen. Her skal unge mennesker have en mulighed for at stifte bekendtskab med branchen og udfolde sine idéer.</p><p>- I første omgang er det et spørgsmål om at inspirere unge.</p><p>Da Rune Tolsgaard selv var ung, var der nemlig ikke et miljø i stil med det, han vil være med til at skabe på Mors.</p><p>- Jeg er ikke sikker på, jeg var taget til at Aarhus eller København for at finde de miljøer, forklarer han, hvis et lignende tilbud havde fandtes.</p><p>Hvis man ønsker at blive en del af akademiet, skal man sende en videoansøgning som en del af optagelsen.</p>",
+  "link": "https://www.tv2nord.dk/morsoe/saerligt-ojeblik-fik-angora-profil-hjem-c4357",
+  "published": "Wed, 30 Dec 26 09:47:00 +0100",
+  "guid": "https://www.tv2nord.dk/morsoe/saerligt-ojeblik-fik-angora-profil-hjem-c4357",
   "category": "No category"
+ },
+ {
+  "title": "Erik Bandholm har arbejdet med it-sikkerhed i 15 år. Han har aldrig set noget lignende",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/erhverv/erik-bandholm-har-arbejdet-med-it-sikkerhed-i-15-aar-han-har-aldrig-set-noget-lignende/6295305?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Wed, 30 Dec 2026 13:32:45 Z",
+  "guid": "5cef607c-f7a2-4ebe-918b-29a1b598eae6",
+  "category": "Erhverv"
+ },
+ {
+  "title": "Familien sælger Superland. 10 års regnskaber viser, hvad der kom ud af at holde fast",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/erhverv/familien-saelger-superland-10-aars-regnskaber-viser-hvad-der-kom-ud-af-at-holde-fast/6299906?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Wed, 30 Dec 2026 11:13:28 Z",
+  "guid": "da089a75-4be1-4eb2-9893-b1d55fc83c1d",
+  "category": "Erhverv"
+ },
+ {
+  "title": "AaB-overblik: Pudel og AaB skilles",
+  "description": "Få overblikket over de vigtigste AaB-nyheder",
+  "link": "https://nordjyske.dk/nyheder/sport/aab-overblik-faa-seneste-nyt-her/6007256?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Wed, 22 Apr 2026 07:27:27 Z",
+  "guid": "114fe8e9-35ae-4da8-b642-4f6bc42ab648",
+  "category": "Sport"
+ },
+ {
+  "title": "Efter ti års kamp er projekt til 750 millioner kommet nærmere: - Vi er sådan set klar",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/thisted/efter-ti-aars-kamp-er-projekt-til-750-millioner-kommet-naermere-vi-er-saadan-set-klar/6299238?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Wed, 30 Dec 2026 11:00:47 Z",
+  "guid": "bd604687-d5cf-4ab3-bf0d-b610da054012",
+  "category": "Thisted"
+ },
+ {
+  "title": "Lokalpolitiker: Vi skal have p-vagterne tilbage",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/nordjylland/lokalpolitiker-vi-skal-have-p-vagterne-tilbage/6294481?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Wed, 30 Dec 2026 10:32:47 Z",
+  "guid": "b645c2c8-a41d-40a7-b07c-62d318191884",
+  "category": "Debat"
+ },
+ {
+  "title": "De kørte forbi den tomme restaurant hver dag: Nu åbner Maria og Steffan et helt nyt madsted",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/jammerbugt/de-koerte-forbi-den-tomme-restaurant-hver-dag-nu-aabner-maria-og-steffan-et-helt-nyt-madsted/6299200?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Wed, 30 Dec 2026 10:00:49 Z",
+  "guid": "8f89e993-de43-4037-8abc-08df6260cf43",
+  "category": "Mad & Drikke"
  },
  {
   "title": "Madrasfabrikken i Hurup sendte 100 millioner til sin ejer. Så kom revisorens advarsel",
@@ -279,6 +326,14 @@
   "published": "Wed, 30 Dec 2026 04:00:47 Z",
   "guid": "79c0ccb9-e9e3-408a-991c-ee76b9e544c5",
   "category": "Hjørring"
+ },
+ {
+  "title": "Infernal sørgede for at Skråen hoppede ind i 2027",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/kultur/infernal-soergede-for-at-skraaen-hoppede-ind-i-2027/6299819?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Wed, 30 Dec 2026 10:52:33 Z",
+  "guid": "ef9006af-52b3-408a-0feb-08df6294707d",
+  "category": "Kultur"
  },
  {
   "title": "Pirates var på vej mod nyt nederlag, men så blev alt vendt på hovedet: Det er et godt pejlemærke",
@@ -345,14 +400,6 @@
   "category": "Erhverv"
  },
  {
-  "title": "AaB-overblik: Olsson skifter til norsk klub",
-  "description": "Få overblikket over de vigtigste AaB-nyheder",
-  "link": "https://nordjyske.dk/nyheder/sport/aab-overblik-faa-seneste-nyt-her/6007256?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Wed, 22 Apr 2026 07:27:27 Z",
-  "guid": "114fe8e9-35ae-4da8-b642-4f6bc42ab648",
-  "category": "Sport"
- },
- {
   "title": "Nordjyllands vildeste gør-det-selv-projekt? Fra forladt ruin til herregård på tre år",
   "description": "",
   "link": "https://nordjyske.dk/nyheder/samfund/nordjyllands-vildeste-goer-det-selv-projekt-fra-forladt-ruin-til-herregaard-paa-tre-aar/6295110?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
@@ -367,53 +414,5 @@
   "published": "Tue, 29 Dec 2026 04:11:47 Z",
   "guid": "7a7cf58f-d155-403e-80e3-d873b801e8c7",
   "category": "Natur og miljø"
- },
- {
-  "title": "I årevis har de kæmpet for et bydelshus i Vejgaard. Nu har de 22 millioner kroner på budgettet",
-  "description": "",
-  "link": "https://nordjyske.dk/nyheder/aalborg/i-aarevis-har-de-kaempet-for-et-bydelshus-i-vejgaard-nu-har-de-22-millioner-kroner-paa-budgettet/6280097?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Tue, 29 Dec 2026 04:05:50 Z",
-  "guid": "96f7c20f-b58f-4f23-b40a-b3572e5cec7c",
-  "category": "Aalborg"
- },
- {
-  "title": "Økonomi spiller vigtig rolle i genrejsning af White Hawks, men der er én person, som alle fremhæver",
-  "description": "Casper Stockfisch har på få måneder fået sat et stort og mærkbart aftryk på Frederikshavn White Hawks, og der blæser i det hele taget positive vinde over havnebyen",
-  "link": "https://nordjyske.dk/nyheder/sport/oekonomi-spiller-vigtig-rolle-i-genrejsning-af-white-hawks-men-der-er-n-person-som-alle-fremhaever/6298850?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Tue, 29 Dec 2026 05:04:47 Z",
-  "guid": "a2d8781e-c486-44dc-b6d8-03a86c7d4090",
-  "category": "Sport"
- },
- {
-  "title": "Han ville bare være sin egen chef. Så begyndte Teslaernes batterier at gå i stykker",
-  "description": "",
-  "link": "https://nordjyske.dk/nyheder/erhverv/han-ville-bare-vaere-sin-egen-chef-saa-begyndte-teslaernes-batterier-at-gaa-i-stykker/6291734?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Mon, 28 Dec 2026 04:10:49 Z",
-  "guid": "2a85ffbe-bee2-47d9-a08c-37dc95b73996",
-  "category": "Erhverv"
- },
- {
-  "title": "Politiet slog til mod lokale indbrudstyve: Alligevel var der \"usædvanligt\" mange indbrud juleaften",
-  "description": "",
-  "link": "https://nordjyske.dk/nyheder/krimi/politiet-slog-til-mod-lokale-indbrudstyve-alligevel-var-der-usaedvanligt-mange-indbrud-juleaften/6298617?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Mon, 28 Dec 2026 18:31:49 Z",
-  "guid": "e7a03a2f-3f40-4fd0-9422-01ff505ea6cb",
-  "category": "Krimi"
- },
- {
-  "title": "Rekordstort publikum så Frederikshavn banke Aalborg",
-  "description": "",
-  "link": "https://nordjyske.dk/nyheder/sport/rekordstort-publikum-saa-frederikshavn-banke-aalborg/6298996?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Mon, 28 Dec 2026 20:48:43 Z",
-  "guid": "b2df791e-fcbe-4ebf-b1bf-f16e43c8f525",
-  "category": "Sport"
- },
- {
-  "title": "Kommunen ændrede kurs: Ældre måtte alligevel få julebesøg",
-  "description": "Efter udsigten til en juleaften i isolation kunne beboerne på Læsø Plejehjem alligevel få besøg af deres pårørende. Kommunen havde været for restriktiv, erkender kommunaldirektør Kurt Bennetsen, der nu beklager forløbet",
-  "link": "https://nordjyske.dk/nyheder/laesoe/kommunen-aendrede-kurs-aeldre-maatte-alligevel-faa-julebesoeg/6298613?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Mon, 28 Dec 2026 18:02:47 Z",
-  "guid": "e5922e54-430c-4379-afee-8705786c0f96",
-  "category": "Læsø"
  }
 ]
