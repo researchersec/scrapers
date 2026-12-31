@@ -1,5 +1,23 @@
 [
  {
+  "title": "Parkering er gratis - alligevel risikerer man bøder på nyt hospital",
+  "description": "I efteråret besluttede Region Nordjylland at gøre parkering gratis for alle på det nye hospital i Aalborg.",
+  "link": "https://www.dr.dk/nyheder/indland/parkering-er-gratis-alligevel-risikerer-man-boeder-paa-nyt-hospital",
+  "published": "Thu, 31 Dec 2026 09:38:00 GMT",
+  "guid": "urn:dr:umbraco:article:75ca69eb-13b7-420f-88c4-9d7885b1fe73",
+  "category": "No category",
+  "media_content": "https://asset.dr.dk/drdk/umbraco-images/4bfdqln3/hby-2026-1-1200px.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
+ },
+ {
+  "title": "Monica fik diabetes under graviditeten – nu minder et brev hende om at blive tjekket",
+  "description": "Flere kvinder med tidligere graviditetsdiabetes får tjekket blodsukkeret efter besked i e-Boks.",
+  "link": "https://www.dr.dk/nyheder/indland/monica-fik-saerlig-sygdom-under-graviditeten-nu-minder-et-brev-hende-om-blive-tjekket",
+  "published": "Thu, 31 Dec 2026 06:10:00 GMT",
+  "guid": "urn:dr:umbraco:article:a332f277-a7ea-4a57-9bc1-489300d4374c",
+  "category": "No category",
+  "media_content": "https://asset.dr.dk/drdk/umbraco-images/isrgvsnp/monica_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
+ },
+ {
   "title": "Slut med røg og snus? Nyt forslag vil gøre dit nytårsforsæt overflødigt",
   "description": "Hvis det står til Kræftens Bekæmpelse, skal personer født i 2015 eller senere aldrig kunne købe tobak eller nikotinprodukter.",
   "link": "https://www.dr.dk/nyheder/indland/slut-med-roeg-og-snus-nyt-forslag-vil-goere-dit-nytaarsforsaet-overfloedigt",
@@ -158,22 +176,44 @@
   "media_content": "https://asset.dr.dk/drdk/umbraco-images/yahdd2ut/lucia_forside.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
  },
  {
-  "title": "Ansat brød sammen i baglokalet: Barejer giver julefrokostgæster en opsang",
-  "description": "Klask i røven og klamme kommentarer har fået Kristian Ishøy til at løfte pegefingeren over for julegæsterne.",
-  "link": "https://www.dr.dk/nyheder/indland/ansat-broed-sammen-i-baglokalet-barejer-giver-julefrokostgaester-en-opsang",
-  "published": "Fri, 11 Dec 2026 20:22:00 GMT",
-  "guid": "urn:dr:umbraco:article:93e9dcab-bddd-4cbc-9c9a-3a5f205fd02e",
-  "category": "No category",
-  "media_content": "https://asset.dr.dk/drdk/umbraco-images/v01n4rcb/barejer.png?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
+  "title": "Togene holder stille mellem Skørping og Aalborg: Person død som følge af påkørsel",
+  "description": "<p>Togene holder stille mellem Skørping og Aalborg på grund af en personpåkørsel. </p><p>Det skriver DSB på deres hjemmeside. </p><p>Der er bestilt togbusser til strækningen, og de forventes at fremme ved både Skørping og Aalborg Station omkring klokken 11.10.</p> <p>DSB forventer tidligst at genoptage togdriften på strækningen fra klokken 12.</p><p>Ifølge Nordjyllands Politi er en person død som følge af påkørslen, der er sket 200-300 meter syd for Aalborg. Politiet arbejder lige nu på at få identificeret den afdøde, så de pårørende kan underrettes, skriver de på Politi Update. </p><p>Politiet mistænker ikke, der er sket en kriminel handling, og politiet skriver videre, at man inden for kort tid ventes at genoptage togdriften.</p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/aalborg/togene-holder-stille-mellem-skorping-og-aalborg-person-pakort-af-tog-6ec7b",
+  "published": "Thu, 31 Dec 26 10:17:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/aalborg/togene-holder-stille-mellem-skorping-og-aalborg-person-pakort-af-tog-6ec7b",
+  "category": "No category"
  },
  {
-  "title": "To mænd sigtet: Blændede militærhelikopter med laserlys",
-  "description": "Efter hændelsen sporede helikopteren mændenes bil på vej til hjemadressen",
-  "link": "https://www.dr.dk/nyheder/indland/maend-sigtet-blaendede-militaerhelikopter-med-laserlys",
-  "published": "Fri, 11 Dec 2026 16:00:00 GMT",
-  "guid": "urn:dr:umbraco:article:14420c11-3807-4ecb-b965-47685d2cc789",
-  "category": "No category",
-  "media_content": "https://asset.dr.dk/drdk/umbraco-images/if0nevst/laserlys.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium"
+  "title": "Magnus blev vraget på grund af diagnose: Regelændring har ikke hjulpet unge som ham",
+  "description": "<p>Han har aftjent sin værnepligt og er blevet godkendt af Forsvarets psykologer. <a href=\"https://www.tv2nord.dk/jammerbugt/forsvaret-skriger-paa-soldater-men-magnus-maa-ikke-komme-i-militaeret\" rel=\"noopener noreferrer\" target=\"_blank\"><em>Alligevel er Magnus Iversen</em></a><em> </em>blevet skrottet til et job som hundefører på Flyvestation Aalborg.</p><p>Og han er ikke den eneste unge, der er blevet vraget som følge af en psykisk diagnose. Derfor Valgte Forsvaret at lempe kravene, så flere unge med psykiske diagnoser kunne blive optaget.</p><p>Men diagnose-lempelsen har endnu ikke haft en effekt. Det viser nye tal, som <a href=\"https://www.dr.dk/nyheder/indland/det-var-paa-tide-regler-blev-aendret-i-forsvaret-et-aar-efter-har-det-ingen-effekt-haft\">DR</a> har fået.</p><p>I første halvår af 2025 - altså før regelændringen trådte i kraft - blev 8,6 procent af alle unge mænd med psykiske diagnoser erklæret egnet eller delvist egnet. I første halvdel af 2026 var det faldet en smule til 5,5 procent.</p><p>Tallene ærgrer Marianne Skjold, der er direktør for Psykiatrifonden. Hun siger til mediet, at det &#039;klinger lidt af stigmatisering.</p><p>Også hos forsvarsminister Jeppe Bruus vækker tallene ærgelse. </p><p>- Flere og flere unge får en psykisk diagnose, og det skal altså ikke være en hindring for at kunne komme ind og få aftjent sin værnepligt, siger han til DR, inden han fortsætter:</p><p>- Vi har brug for alle dygtige kompetencer i Forsvaret, og derfor skal vi selvfølgelig også sørge for, at det her billede kommer til at se anderledes ud.</p>",
+  "link": "https://www.tv2nord.dk/aalborg/magnus-blev-vraget-pa-grund-af-diagnose-regelaendring-har-ikke-hjulpet-unge-som-ham-6a913",
+  "published": "Thu, 31 Dec 26 08:53:00 +0100",
+  "guid": "https://www.tv2nord.dk/aalborg/magnus-blev-vraget-pa-grund-af-diagnose-regelaendring-har-ikke-hjulpet-unge-som-ham-6a913",
+  "category": "No category"
+ },
+ {
+  "title": "Har du handlet ind til nytår her? Forhandler tilbagekalder fyrværkeri",
+  "description": "<p>Hvis du har købt fyrværkeri hos Hvidt &amp; Frit Dronninglund EL &amp; Hvidevarecenter, er der god grund til at læse med her. </p><p>Forhandleren har nemlig tilbagekaldt et produkt, fordi de har konstateret, at nogle pakker af juniorsortimentet ASB100 har været udsat for fugt.</p><p>Det skriver de i et opslag på Facebook.</p><p>&#039;Har du købt ASB100 juniorsortiment hos os, så tjek venligst din pakke: Er emballagen fugtig, bulet, misfarvet eller blød, kan den have været udsat for fugt. Brug ikke fyrværkeriet, og prøv ikke at tørre det. Kom ind i butikken i dag, så bytter vi det,&#039; lyder det i opslaget.</p><p>Hvis man er i tvivl om, der er noget galt med ens produkt, kan man tage pakken med ind til butikken, så tilbyder forhandleren at tage et kig på det. </p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/broenderslev/har-du-handlet-ind-til-nytar-her-forhandler-tilbagekalder-fyrvaerkeri-adbb9",
+  "published": "Thu, 31 Dec 26 08:17:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/broenderslev/har-du-handlet-ind-til-nytar-her-forhandler-tilbagekalder-fyrvaerkeri-adbb9",
+  "category": "No category"
+ },
+ {
+  "title": "Advarer om glatte veje - sådan bliver nytårsvejret",
+  "description": "<p>Nytårsaftensdag står nordjyderne op til glatte veje.</p><p>Årets sidste dag starter ud med overvejende tørvejr, men i løbet af formiddagen trækker nogle ret kraftige byger ind over landet. I Nordjylland kan disse byger stedvis være med torden.</p><p>Ellers bevæger denne stribe af regnbyger sig østover, så hele landet i perioder kan få noget regn i løbet af formiddags- og eftermiddagstimerne.</p><p>Herefter bliver det i en periode mest tørt, inden der venter spredte byger selve nytårsaften.</p><p>Temperaturen ligger på tre til seks grader, mens vinden bliver let til jævn fra sydlig retning. Sol bliver der ikke meget af.</p> <p><br /></p>",
+  "link": "https://www.tv2nord.dk/kort-nyt/nordjylland/advarer-om-glatte-veje-sadan-bliver-nytarsvejret-4dc7b",
+  "published": "Thu, 31 Dec 26 07:17:00 +0100",
+  "guid": "https://www.tv2nord.dk/kort-nyt/nordjylland/advarer-om-glatte-veje-sadan-bliver-nytarsvejret-4dc7b",
+  "category": "No category"
+ },
+ {
+  "title": "Analyse: Ti nedslag i nordjysk politik 2026",
+  "description": "<p>Hvor der er politikere, der træder til, er der andre, der må se sig vraget. Og således også i Nordjylland. </p><p>Året bød på glade debutanter, på skuffede eks’er, på dramaer og på mere eller mindre frivillige partiskifter.</p><p>Når man (og ikke mindst vi medier!) som i denne årskavalkade stiller skarpt på det politiske liv, er der en tendens til at bruge rigtig megen tid og mange linjer på nogle enkelte, store og oftest også vigtige sager og til gengæld at overse det store flertal af folkevalgte, der stiller og roligt på hver deres poster arbejder for at gøre den lille og den store verden til et bedre sted. De gør det uden mange falbelader, uden for søgelyset og ikke sjældent i samarbejder, der ikke kun følger de traditionelle politiske skillelinjer.</p><p>Uden alle dem ville vores folkestyre være ilde stedt. </p><p>Så send også dem en venlig tanke, når vi nu – i ti nedslag - genkalder os nogle af de begivenheder, der i 2026 trak overskrifter i nordjysk politik. </p> <h2>GODDAG TIL FEM NYE FØRSTEMÆND</h2><p>Da 2025 blev til 2026, kunne Jon Andersen (V), Niels Odgaard (K), Christian Hem (V), Jens Dahlgaard (S) og Jesper Skov Mikkelsen (V) officielt kalde sig borgmestre. Valget i november 2025 havde fået et udfald, der gjorde dem til nye politiske ledere af henholdsvis Frederikshavn, Læsø, Jammerbugt, Morsø og Mariagerfjord kommuner. </p><p>Tre af dem har kunnet finde sig til rette i den ny rolle helt uden at skæve til forgængeren i byrådssalen: På Læsø og i Mariagerfjord genopstillede den hidtidige borgmester slet ikke, og på Mors valgte førstemanden gennem 12 år, Hans Ejner Bertelsen (V), skønt genvalgt til kommunalbestyrelsen to måneder tidligere, 1. februar at forlade lokalpolitik &#039;af personlige årsager&#039; efter at være blevet vraget til borgmesterposten. </p><p>I Frederikshavn og Jammerbugt sidder den foregående borgmester fortsat med ved bordet: Karsten Thomsen (S), der afløste Frederikshavns førstedame Birgit S. Hansen midt i forrige periode, er fortsat byrådsmedlem. Det samme er Mogens Chr. Gade (V), Jammerbugts borgmester siden undfangelsen i 2007. Han valgte – noget usædvanligt – at genopstille til kommunalbestyrelsen, men ikke til borgmesterposten, som partifællen Christian Hem i stedet overtog.</p><h2>DIREKTE I BORGMESTERSTOLEN</h2><p>Med valget af Jon Andersen (V) fik Frederikshavn en borgmester, der ikke tidligere havde siddet i et byråd. Det er set før, men ikke det normale. Oftest har en politiker, der bliver borgmester, arbejdet sig op gennem geledderne i byrådet og høstet erfaring – og lært, hvordan &quot;systemet&quot; fungerer.</p><p>Jon Andersen sikrede sig borgmesterposten i en bred konstituering, der dog ikke omfattede dét parti, der i årene forinden havde siddet på magten i Frederikshavn. Heller ikke i det første budgetforlig kom Socialdemokratiet med.</p><p>Jon Andersen har i sit første borgmesterår været tilsmilet af, at en række nye projekter på forsvarsområdet har skabt ny aktivitet i kommunen, og også på den tidligere stærkt udfordrede havn i Frederikshavn synes det at gå den rigtige vej. Selv er Jon Andersen gået til opgaven som borgmester på sin måde, hvilket blandt andet indebærer en anden og mindre centraliseret ledelsesform. Hans meget synlige og gennemført optimistiske tilgang tolkes af nogle i byrådet som &#039;et velkomment frisk pust&#039;, mens andre noterer, at man godt kan mærke, at borgmesteren har en fortid som konsulent.</p><p>Det sidste er ikke ment som nogen ros ...</p> <h2>LIGESTILLING I FOLKETINGET</h2><p>Mens alle 11 nordjyske kommuner nu styres af mænd, var kønsfordelingen i den nye nordjyske delegation i Folketinget en hel del mere ligelig efter valget 24. marts 2026.</p><p>19 nordjyske medlemmer blev det til, da stemmerne var talt op. Ti af dem er mænd, ni er kvinder.</p><p>Syv af de 19 – to kvinder og fem mænd - er nyvalgte: Thomas Klimek (S), Steffen Holme Helledie (RV), den konservative Sofie Therese Svendsen, Christina Lykke Eriksen (SF), Peter Larsen (LA), Anders Vistisen (DF) og Anna Bjerre Johansen fra Alternativet.</p><p>Hos de radikale havde man denne gang lagt ekstra mange kræfter i at få valgt et nordjysk folketingsmedlem. Dén, man i 2022, hvor veteranen Marianne Jelved stoppede, fik valgt, Christian Friis Bach, skiftede i 2024 nemlig til Venstre.</p><p>Derefter stod de nordjyske radikale frem til valget i 2026 i den for dem helt uvante situation, at de ikke havde en repræsentant på tinge. Dét skulle der laves om på, svor de – og opstillede Carsten Bedsted som ny spidskandidat.</p><p>Det lykkedes, takket været en fremgang til 3,7 pct. af de nordjyske stemmer, at sikre partiet et mandat i landsdelen. Men da de personlige stemmer var talt op, var det Steffen Holme Helledie fra Aalborg og ikke spidskandidaten, der var valgt.</p><p>Helledie var et halvt år tidligere blevet nyvalgt til byrådet i Aalborg, som han nu valgte at sige farvel til.</p> <h2>VRAGET EFTER 21 ÅR</h2><p>I 2002 blev den dengang 26-årige Torsten Schack Pedersen opstillet som Venstres folketingskandidat i Thistedkredsen. Med afsæt i posten som landsformand for Venstres Ungdom blev han nyvalgt til tinget tre år senere og sad der uafbrudt i godt 21 år, indtil han i marts 2026 ikke mere gjorde det.</p><p>For Venstre tabte et af sine hidtidige tre mandater i Nordjylland, og det kostede Torsten Schack Pedersen pladsen.</p><p>Kort før sin 50 års-fødselsdag skulle den cand. polit-uddannede eks-politiker ud at finde en erstatning for det stort set eneste arbejde, han har haft, når man ser bort fra nogle år som slagteriarbejder på Tican i Thisted i de helt unge år.</p><p>Til gengæld er der ikke mange ordførerposter eller politiske hverv, han ikke har bestridt. I august 2024 kronedes den solide, loyale politiske karriere med en post som minister for samfundssikkerhed og beredskab, men heller ikke dén synlighed, det gav, kunne opveje konsekvenserne af Venstres markante tilbagegang ved 2026-valget.</p><p>Heller ikke hustruen, forhenværende kirkeminister Louise Elholm, som han fra 2007 har siddet i Folketinget sammen med, opnåede genvalg.</p><p>Torsten Schack Pedersen har betegnet sig selv som &#039;rugbrødspolitiker&#039; og som én, der har gravet sig ned i lovforslag og udvalgsbetænkninger. Efter sit ufrivillige farvel sagde han til Berlingske: &#039;Om jeg fortryder, at jeg ikke har danset på TikTok for at blive valgt? Nej. Ikke en smule&#039;.</p> <h2>FARVEL TIL FORMANDSPOST</h2><p>Anna Bjerre Johansen fik mange opgaver, da hun 24. marts blev nyvalgt til Folketinget for Alternativet i Nordjylland.</p><p>Partiet er et af tingets mindste, så de fem folketingsmedlemmer må alle løfte mange ordførerskaber og udvalgsposter. Den nyvalgte politiker – der på tingets hjemmeside angiver sin titel som &#039;klimaretfærdighedsaktivist&#039; – valgte imidlertid kort før jul at frasige sig en af de tildelte poster, nemlig som formand for tingets klima-, energi og forsyningsudvalg.</p><p>Det skete for at få tilstrækkelig tid til de otte ordførerposter og hvervet som forperson for Alternativets folketingsgruppe.</p><h2>STEMMESLUGER BLIVER – MEN HVOR LÆNGE?</h2><p>41.721 nordjyder stemte ved follketingsvalget i 2026 personligt på statsminister Mette Frederiksen. Det gjorde hende – igen – til landsdelens største stemmesluger, selv om hun ligesom resten af sit parti gik stærkt tilbage. I 2022 fik hun 60.837 personlige stemmer.</p><p>Det samlede valgresultat førte efter langvarige forhandlinger i juni til, at Mette Frederiksen igen blev statsminister, denne gang for en firparti-regering, der foruden hendes eget parti omfatter SF, Radikale og Moderaterne.</p> <p>Med på ministerholdet er endnu et nordjysk valgt folketingsmedlem, Ane Halsboe-Jørgensen, der vendte tilbage til Beskæftigelsesministeriet og tillige blev ligestillings-minister. Hun har på syv år løftet ansvaret for hele otte forskellige ministerier!</p><p>Regeringens sammensætning – især statsministerens beslutning om at lade Nicolai Wammen og Peter Hummelgaard bytte poster – udløste heftig intern debat om arvefølgen i Socialdemokratiet, hvor mange i valgkampen havde fornemmet på Mette Frederiksen, at dette godt kunne være hendes sidste valgkamp. I efteråret signalerede Mette Frederiksen, formentlig også for at gyde olie på vandene, på partiets årsmøde i Aalborg, at hun da sagtens kunne finde på at være sit partis frontfigur ved endnu et folketingsvalg.</p><p>Mette Frederiksen, der i slutningen af 2027 fylder 50, har været folketingsmedlem i 25 år og partiformand i snart 12 år.</p><p>At hun inden så længe ser sig om efter nye opgaver, er derfor ikke usandsynligt. I 2029 skal en række europæiske topposter besættes påny. Selv om Mette Frederiksen har stor international rutine og mange steder i udlandet nyder stor opbakning, står de europæiske socialdemokratier i disse år dårligt, hvilket kan bremse for en post helt i toppen. Under alle omstændigheder kan Mette Frederiksen i 2029 pege på sig selv som dansk EU-kommissær – men måske vælger hun til den tid et helt andet spor.</p> <h2> BYGGERI FÆRDIGT EFTER 13 ÅR</h2><p>Det vil være en underdrivelse at sige, at 2026 har været et svært år for Venstre. Alligevel gik partiet ind i 2026 med otte nordjyske borgmesterposter og ikke mindst en regionsrådsformand, der efter 2025-valget var blevet kåret til genvalg af en hidtil uset og bred koalition.</p><p>Mads Duedahl (V) kunne 12. maj 2026 drage et lettelsens suk, da det nye sygehus i Aalborg – tidligere kendt under betegnelsen supersygehuset – blev indviet, 13 år efter første spadestik og efter utallige forsinkelser og problemer. De første patienter rykkede ind i månederne forinden, også selv om langt fra alt kørte på skinner. Men nu var datoen sat og dronning Mary inviteret!</p><p>Da Mads Duedahl i 2021 blev nyvalgt til regionsrådet og gaflede formandsposten fra Socialdemokratiet, lå det i kortene, at færdiggørelsen af sygehuset var hans allervigtigste opgave. Nu skal han have et slanket regionsråd på 25 medlemmer til at fungere og en ny, stor sundhedsreform kørt i gang. Den træder officielt i kraft 1. januar 2027, men problemer med at rekruttere personale gør, at der i hvert fald et antal måneder ind i det nye år nogle steder køres med ad hoc-løsninger, der ikke helt flugter reformens overordnede struktur.</p><p>Mads Duedahl regnes internt i Venstre som en central brik i &#039;næste generation&#039; – dem, der kan rykke helt i front, når Troels Lund Poulsen en dag stopper. Til denne gruppe hører også en anden nordjyde, Marie Bjerre, der efter folketingsvalget trådte af som minister, men med 15.319 personlige stemmer forøgede sin stemmetal med 50 procent og blev topscorer i Nordjylland efter de to partiledere Mette Frederiksen og Inger Støjberg.</p><h2>FRA STØVRING TIL CHRISTIANSBORG</h2><p>Et kommunalt engagement i Støvring har i to tilfælde ført til medlemskab af Folketinget. Og nu også til et samlet farvel til tinget.</p><p>Lise Bech var fra 1999 til 2006 byrådsmedlem i Støvring, valgt for Dansk Folkeparti. I 2015 rykkede hun ind på Christiansborg og sad i tinget frem til valget i 2026, de sidste fire år som repræsentant for Danmarksdemokraterne.</p><p>Hun og socialdemokraten Bjarne Laustsen mødtes aldrig i byrådet, hvor han var medlem fra 1986 til 1993. I 1992 blev han første gang valgt til Folketinget.</p><p>Forud for valget i 2026 meddelte begge, at de ikke genopstillede. Modsat Lise Bech har Bjarne Laustsen ikke ganske lagt det politiske på hylden: Han blev i november 2025 valgt til byrådet i Rebild, hvor han i dag er medlem af økonomiudvalget.</p><h2>PER LARSEN VAR IMOD – NU SIGER PARTIET JA</h2><p>I 2024 foreslog Alternativet i Folketinget at pålægge den daværende regering at stoppe al pelsavl i Danmark. Fra tingets talerstol &#039;begræd&#039; den konservative dyrevelfærdsordfører, nordjyden Per Larsen, at branchen var ved at lukke og varslede derfor, at hans parti &#039;selvfølgelig&#039; ville stemme imod forslaget (som ikke blev vedtaget).</p><p>Siden er mink stort set fortid, men der avles fortsat chinchillaer. Og i januar skal Folketinget så behandle et stort set tilsvarende forslag, nu stillet af Alternativet og Enhedslisten. Og denne gang stemmer de konservative for, oplyser partiets nuværende dyrevelfærdsordfører, Mai Mercado, til Politiken.</p><p>Hun har overtaget posten, efter at Per Larsen i marts 2026 ikke opnåede genvalg. Og konstaterer, at i dag ser partiet anderledes på, hvad der er etisk ansvarligt og forsvarligt.</p><p>Sådan er politik også: Tiderne ændrer sig, og når en politiker, der har brændt for ét synspunkt, forsvinder, åbner det for et kursskifte.</p><p>Ved valget i marts fik Per Larsen næsten lige så mange personlige stemmer som ved valget fire år tidligere. Men han blev i Nordjylland overhalet af Sofie Therese Svendsen, der fik 122 stemmer mere end ham – og derfor erobrede det enlige konservative mandat i landsdelen.</p><p>Hun var i forvejen byrådsmedlem i Aalborg – en post, hun efterfølgende har opgivet.</p><p>Per Larsen er fortsat medlem af regionsrådet.</p> <h2> HAN SLAP FOR SIBIRIEN</h2><p>Folketinget blev i ugerne efter valget 24. marts beriget med et ganske stort antal løsgængere. 27. oktober fulgte endnu én af slagsen, da Venstres folketingsgruppe ekskluderede nordjyden Preben Bang Henriksen.</p><p>Han havde ikke villet love at følge partidisciplinen uanset hvad, og så var &#039;ed ud!</p><p>Den 72-årige nestor i Folketinget blev efter 15 år som Venstre-politiker mod sin vilje løsgænger og er nu rykket til en plads bagest i folketingssalen, også kendt som grebningen. Han slap til gengæld for en tur til Sibirien – øgenavnet for de allerfjerneste kontorer i Folketinget. Velvilje hos kolleger fra andre partier sikrede ham et nyt kontor ikke langt fra folketingssalen.</p><p>Hans exit betyder, at han beholder sine udvalgsposter – dog ikke dén i udvalget, der fører tilsyn med efterretningstjenesterne. Den har Troels Lund Poulsen selv overtaget.</p><p>Preben Bang Henriksen var i mange år Venstres retsordfører. Den post er i stedet overdraget til en anden jurist, partiets nu enlige nordjyske medlem Marie Bjerre.</p><p>Den ny tilværelse betyder indiskutabelt færre muskler i det politiske arbejde for nordjyden. Han taler nu ikke mere på vegne af et parti, men alene på vegne af sig selv.</p><p>Kort før jul så det ud til, at løsgængeren for første gang siden eksklusionen havde stemt anderledes end sine tidligere partifæller. Da et flertal vedtog at oprette en funktion som medieombudsmand, stemte Venstre for og Preben Bang Henriksen imod, fremgik det af Folketingets referat.</p><p>Brødebetynget måtte nordjyden bagefter vedgå, at han havde trykket på den forkerte knap – angiveligt, fordi en kollega havde forstyrret ham midt under afstemningen! For han var faktisk enig med Venstre. Også på dette punkt.</p><p>Preben Bang Henriksen har fået frierier fra andre partier, der gerne vil have ham som medlem. Men mon ikke den tidligere Venstre-mand gør valgperioden færdig som en-mands-hær med mulighed for at arbejde med dé sager, han selv finder vigtigst.</p>",
+  "link": "https://www.tv2nord.dk/nordjylland/analyse-ti-nedslag-i-nordjysk-politik-2026-549d6",
+  "published": "Thu, 31 Dec 26 07:00:00 +0100",
+  "guid": "https://www.tv2nord.dk/nordjylland/analyse-ti-nedslag-i-nordjysk-politik-2026-549d6",
+  "category": "No category"
  },
  {
   "title": "Bosted og region sagsøgt og presset nytårstorsk - få dagens vigtigste nyheder her",
@@ -200,6 +240,14 @@
   "category": "No category"
  },
  {
+  "title": "Boligblok stod i flammer: Sådan går det et halvt år senere",
+  "description": "<p>En sen torsdag aften sidst i maj fik Line Hørmann Schmidt et chok, da hun kiggede ud af vinduet.</p><p>Det brændte i boligblokken overfor.</p><p>Hendes mand, Kenneth Hørmann Schmidt, stormede resolut ud af parrets hjem i Nykøbing for at banke på i lejlighederne i blokken.</p><p>Ikke længe efter stod boligblokken i flammer.</p><p>Det er syv måneder siden, og den dramatiske aften fylder ikke meget i tankerne længere, fortæller Kenneth Hørmann Schmidt.</p><p>- Jeg tænker faktisk overhovedet ikke på det mere, siger han.</p><h2>Havde problemer med at trække vejret</h2><p>Det gjorde han dog i ugerne og månederne efter. Den voldsomme oplevelse kunne nemlig mærkes fysisk.</p><p>- Jeg havde lidt problemer med at trække vejret i en måneds tid, fortæller Kenneth Hørmann Schmidt, som dog ikke længere har mén efter de røgfyldte minutter, hvor han bankede på og hjalp beboere ud af blokken.</p><p>Hans indsats var blevet bemærket i Nykøbing. Det fandt han ud af i tiden efter.</p><p>- Det var da sjovt at gå rundt i byen bagefter og opleve, at folk kaldte mig for en helt, beretter han med smil på læben.</p><p>I dag fortryder Kenneth Hørmann Schmidt på ingen måde sine instinktive handlinger, selvom de også udsatte ham selv for fare.</p><p>- Jeg tænkte ikke noget, da det skete. Jeg er altid gået forrest, når nogen har brug for hjælp, siger han.</p><h2>Nogle er flyttet i andre blokke</h2><p>Imens Kenneth Hørmann Schmidt hjalp mennesker ud i den brændende boligblok, passede hustruen Line på sig selv og parrets tre børn. Da beboerne var ude af lejlighederne, hjalp parret flere af de evakuerede med tæpper og lidt at drikke.</p><p>- Der er blevet talt rigtigt meget om det her i området siden, siger hun.</p><p>Selve boligblokken bærer stadig i høj grad præg af branden, og ingen af genboerne er flyttet tilbage, fortæller Line Hørmann Schmidt.</p><p>- Blokken er stadig i gang med at blive renoveret. Den er stadig helt åben i den øverste del, beretter hun.</p><p>Hun ved, at nogle af beboerne er flyttet ind i andre blokke. Men hvornår den beskadigede bygning igen kan bruges til beboelse, ved hun ikke.</p><p>- Vi har hørt, at der var usikkerhed om, om den skulle renoveres eller rives ned. Men nu går der da folk og arbejder på den hver dag, fortæller Line Hørmann Schmidt.</p>",
+  "link": "https://www.tv2nord.dk/morsoe/boligblok-stod-i-flammer-sadan-gar-det-et-halvt-ar-senere-88cb6",
+  "published": "Wed, 30 Dec 26 19:14:00 +0100",
+  "guid": "https://www.tv2nord.dk/morsoe/boligblok-stod-i-flammer-sadan-gar-det-et-halvt-ar-senere-88cb6",
+  "category": "No category"
+ },
+ {
   "title": "Johannes søster døde på bosted - nu hives bosted og region i retten",
   "description": "<p>For lidt over et år siden ramte tragedien Johanne Bergs familie, da hendes 26-årige søster blev fundet druknet i en sø kun 200 meter fra det bosted på Fyn, hvor hun boede. </p><p>Siden har familien kæmpet for at få klarlagt, hvad der gik galt den nat i november 2025, da Isabell Jensen stak af fra sit bosted og ikke blev fundet før næsten ti timer senere. </p> <p>Nu peger en ny udvikling i sagen så på, at familien har haft ret i, at noget ikke var, som det skulle være. Anklagemyndigheden hos Fyns Politi har nemlig valgt at rejse sig mod bostedet Østruplund på Fyn samt Region Syddanmark, der har ansvaret for bostedet. </p><p>- Det betyder, at det er en alvorlig sag. At det ikke bare er procedure, som er fulgt, som Region Syddanmark har sagt. Det viser, at der er noget her, der måske ikke er gået efter bogen og ikke er i orden, lyder det fra Johanne Berg. </p> <p>For to dage siden fik hun beskeden i sin e-boks om, at bostedet og regionen nu er tiltalt for omsorgssvigt af hendes søster Isabell Jensen. </p> <h2>Blev først fundet efter knap ti timer</h2><p>Hun var født med en hjerneskade, var mentalt retarderet med en IQ på 60 og havde betydelig og varig nedsat psykisk funktionsevne. </p><p>Hun blev derfor visiteret til bostedet Østruplund på Fyn af Frederikshavn Kommune, fordi kommunen og familien vurderede, at botilbuddet kunne varetage netop hendes behov for aktiviteter og ikke mindst sikkerhed.</p><p>Isabell Jensen fik bevilget en fast nattevagt, mens der på stedet også var alarmer på døre og vinduer, som skulle alarmere personalet, når og hvis Isabell Jensen forsøgte at stikke af. Det havde hun nemlig tendens til at gøre. </p> <p>Alligevel gik det grueligt galt i de sene aftentimer 17. november sidste år. Den bevilgede nattevagt var der ikke, og de alarmer, der skulle tilkalde personalet, når Isabell forlod sin lejlighed, virkede ikke.</p><p>Først klokken 00.30 18. november opdagede nattevagten for hele bostedet, at Isabell var forsvundet. Herefter gik der efterfølgende otte timer, før nogen begyndte at lede efter hende. Kort efter blev hun fundet druknet i en sø bare 200 meter væk fra sin lejlighed på bostedet.</p><p>Ifølge den retsmedicinske rapport havde 26-årige Isabell Jensen på det tidspunkt været død i flere timer.</p> <p>Men det har ikke været ligetil for familien at få svar på, hvad der skete med deres lillesøster, og det har fået Johanne Berg til at miste tiltroen til myndighederne. </p><p>- Det er det, at når man som pårørende har en borger, en sårbar borger, der bor på en institution, så stoler man jo blindt på den institution og stoler på, at de tager hånd om og viser omsorg for ens pårørende. Men i den aktindsigt, vi har fået indtil videre, der kan vi jo bare læse, at det ikke er det, der har været tilfældet med Isabell.</p><p>- Det gør ondt indeni, at man på den ene side fik at vide, at det gik så godt så godt, men at dokumentationen viser noget andet, siger Johanne Berg. </p><h2>Vurderer at have &#039;en god sag&#039;</h2><p>Nu vurderer Anklagemyndigheden så, at der er nok dokumentation for, at bostedet og Region Syddanmark har begået så grove fejl, at det kræver en retssag. </p><p>Ifølge lektor ved Juridisk Institut på Aarhus Universitet, Eva Naur, viser det, at Anklagemyndigheden vurderer, at de har &#039;en god sag&#039;. </p><p>- Anklagemyndigheden skal foretage en meget streng vurdering af, hvor sandsynligt det er, at de har en god sag så at sige. Hvis de på forhånd kan se, at det er en håbløs sag, så må de slet ikke rejse tiltalen, slår lektoren fast. </p> <p>Eva Naur påpeger dog også, at det er en usædvanlig sag, når Anklagemyndigheden går ind på socialområdet, og rejser sag mod et bosted og en region. </p><p>- Historisk har det været sådan, at man har tænkt, at de socialretlige fejl, der måtte ske på det sociale område, skulle løses på det sociale område og socialretligt. Man har ikke forventet, at det var noget, som man strafretligt skulle gå ind på. Men i takt med, at der har været flere og flere af de her fejl, der har så alvorlige konsekvenser for beboerne, er der nok opstået en ny opmærksomhed hos Anklagemyndigheden på, at nogle gange af de her fejl er faktisk så alvorlige, at det er strafbart.</p><h2>Håber på ændring af praksis</h2><p>Efter et års kamp vækker tiltalerne noget i &#039;retfærdighedsfølelsen&#039;, lyder det fra Johanne Berg. </p><p>- Det bringer ikke Isabell tilbage, men det giver os en følelse af retfærdighed, af at det er værd at kæmpe for.</p><p>- Jeg håber, at de får en dom for det her massive omsorgssvigt, og så håber jeg, at det ændrer praksis. At normeringer, bemandinger alt sådan noget sikkerhed bliver ændret, så man hele tiden sikrer, at borgeren er i sikkerhed, siger hun og håber, at deres kamp kan hjælpe andre familier i samme situation. </p> <p>Der er endnu ikke fastsat en retsdag for sagen mod bostedet og Region Syddanmark. </p><p>TV2 Fyn har forsøgt at få en kommentar fra Region Syddanmark i forbindelse med tiltalen i et skriftligt svar, skriver de: </p><p>&#039;Regionen er ikke bekendt med indholdet i den konkrete tiltale og ønsker derfor ikke at udtale sig. Af hensyn til tavshedspligten kan regionen heller ikke kommentere på den konkrete sag eller de individuelle beslutninger, der er truffet i forhold til den pågældende borger. </p><p>Selvom Frederikshavn Kommune stod for visitationen af Isabell Jensen til bostedet, er de ikke tiltalt i sagen. </p>",
   "link": "https://www.tv2nord.dk/frederikshavn/johannes-soster-dode-pa-bosted-nu-hives-bosted-og-region-i-retten-32867",
@@ -208,52 +256,52 @@
   "category": "No category"
  },
  {
-  "title": "Kvinde ville forbi handicappede Marius: Så skubbede hun til hans gåvogn",
-  "description": "<p>Treårige Marius var optaget af løverne, der skulle have mad.</p><p>Sammen med sin familie stod han ved løveanlægget i Aalborg Zoo, hvor mange andre gæster også havde samlet sig.</p><p>En ældre kvinde kom gående gennem menneskemængden og skulle forbi familien. Men i stedet for at spørge, om de ville flytte sig, begyndte hun ifølge Marius&#039; mor, Enya Andrea Bønk Christensen, at skubbe til sønnens gåvogn.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/aalborg/kvinde-ville-forbi-handicappede-marius-sa-skubbede-hun-til-hans-gavogn-f190d",
-  "published": "Wed, 30 Dec 26 16:58:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/aalborg/kvinde-ville-forbi-handicappede-marius-sa-skubbede-hun-til-hans-gavogn-f190d",
-  "category": "No category"
+  "title": "Ehlers og Jakobsen tror på Pirates-succes, men er med på, hvor skøjten trykker",
+  "description": "Både cheftræner Heinz Ehlers og kaptajn Julian Jakobsen tror fortsat på Pirates-succes i denne sæson, men skal den komme, så er begge profiler med på, at det kræver forbedringer",
+  "link": "https://nordjyske.dk/nyheder/sport/ehlers-og-jakobsen-tror-paa-pirates-succes-men-er-med-paa-hvor-skoejten-trykker/6299509?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Thu, 31 Dec 2026 10:02:45 Z",
+  "guid": "1624a323-6f77-4ee4-93a9-fa1eb85731f6",
+  "category": "Sport"
  },
  {
-  "title": "76-årige Ole skulle holde nytår alene, men onlineplatform reddede ham",
-  "description": "<p>- Jeg skal til nytårsfest, fortæller Ole Aasholm på 76 år, som til daglig bor i Brønderslev.</p><p>Det er der i sig selv ikke noget bemærkelsesværdigt i. Men det var langt fra en selvfølge for pensionisten, som det ellers kan være for rigtig mange andre. </p><p>For Ole så frem til, endnu engang, at sidde alene i sin stue med TV&#039;et tændt eller med en bog i hånden og skyde nytåret ind. </p><h2>En online platform reddede nytåret</h2><p>I halvandet år har Ole Aasholm været alene, efter hans nu ekskone og ham gik fra hinanden. Ole kommer oprindeligt fra Arden, men flyttede for over 20 år siden til Brønderslev, hvor hans nu ekskone boede. </p><p>Det betyder, at de nye &#039;venner&#039; var fra hendes omgangskreds, og de forsvandt efter bruddet. Med dem forsvandt også det sociale samvær til nytårsfesterne. </p><p>- Det er jo ikke så sjovt at sidde alene jo, fortæller Ole Aasholm, som ellers tilbragte nytåret 2024-2025 alene i sin campingvogn. </p><p>- Jeg vil hellere være sammen med nogle stykker, så vi måske kan få en god dialog igang og ha det lidt sjovt sammen og... feste. </p><p><em>Se indslaget her: </em></p> <p>Heldigvis for Ole fandt han online-forummet &#039;Nytårsvenner&#039;, som den digitale fællesskabsplatform Boblberg står bag sammen med Røde Kors. </p><p>Konceptet går ud på, at man kan tilmelde sig &#039;Nytårsvenner&#039;, og så kan man blive inviteret til fest hjemme hos fremmede, som sidder i lignende situationer. </p><p>For Ole betyder det en tur til  Nørresundby, hvor han skal mødes med 5 fremmede. </p><p>- Det er ikke nogen, jeg kender overhovedet, siger Ole Aasholm. </p><h2>63.000</h2><p>Ole Aasholm og de fem, han skal holde nytår med, er langtfra de eneste, der har gjort brug af konceptet &#039;Nytårsvenner&#039;. </p><p>63.000 mennesker er en del af konceptet, som har eksisteret siden 2021. </p><p>I en pressemeddelelse fortæller Katja Skovgaard fra Røde Kors blandt andet følgende: </p><p>- Nytårsaften er forbundet med store sociale forventninger, og det kan være svært at stå uden nogen at dele aftenen med. </p><h2>Kommer med sig selv</h2><p>- Jeg skal bare have mig selv med, lyder det fra den 76-årige. </p><p>Til festen bliver de fire damer og to herre, og Oles forventninger er i top. </p><p>- Mine forventninger er, at vi får en herlig aften sammen, fortæller han, og fortsætter så:</p><p> - Og at jeg måske kan få nogle nye venner. </p><p>Hvor længe festen varer ved, tør Ole Aasholm ikke at spå om, men han skal selv komme hjem, så det bliver sandsynligvis ikke til den lyse morgen. Men det bliver nok heller ikke før midnat, lyder det fra den 76-årige.</p>",
-  "link": "https://www.tv2nord.dk/broenderslev/ole-skulle-holde-nytar-alene-men-onlineplatform-reddede-ham-51583",
-  "published": "Wed, 30 Dec 26 16:54:00 +0100",
-  "guid": "https://www.tv2nord.dk/broenderslev/ole-skulle-holde-nytar-alene-men-onlineplatform-reddede-ham-51583",
-  "category": "No category"
+  "title": "7 nordjyske profiler om 2027: En går efter fem fartbøder. En anden vil lære at sige nej",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/kultur/7-nordjyske-profiler-om-2027-en-gaar-efter-fem-fartboeder-en-anden-vil-laere-at-sige-nej/6293107?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Thu, 31 Dec 2026 05:01:50 Z",
+  "guid": "d6fbbc57-2e3c-489c-a03c-fdb3a0584578",
+  "category": "Kultur"
  },
  {
-  "title": "Millionregn over nordjyske friluftsprojekter: Syv kommuner får del i pengene",
-  "description": "<p>Friluftsrådet har i december uddelt støtte til 30 projekter i Nordjylland. Samlet får projekterne omkring 2,6 millioner kroner, der skal styrke friluftslivet og skabe flere muligheder for naturoplevelser.</p><p>Den største bevilling går til Rold Skov Disc Golf i Rebild Kommune, der modtager 450.000 kroner til en discgolfbane.</p><p>Det skriver Friluftsrådet i en pressemeddelelse.</p><p>I Aalborg Kommune får Mikkelmark Grundejerforening 249.700 kroner til projektet Livets Park, mens Hjortdal Ungdoms- og Idrætsforening i Jammerbugt Kommune modtager 200.000 kroner til et nyt mødested ved stranden.</p><p>Også projekter i blandt andet Thisted, Hjørring, Mariagerfjord, Frederikshavn og Brønderslev Kommune får del i pengene.</p><p>Støtten skal blandt andet gå til bålhytter, madpakkehuse, udendørs læringsmiljøer og nye aktivitetsmuligheder for børn og voksne.</p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/nordjylland/millionregn-over-nordjyske-friluftsprojekter-cde5b",
-  "published": "Wed, 30 Dec 26 16:06:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/nordjylland/millionregn-over-nordjyske-friluftsprojekter-cde5b",
-  "category": "No category"
+  "title": "Kommentar: Der venter Nordjylland store spørgsmål på kulturområdet i 2027. Her er de største af dem",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/kultur/kommentar-der-venter-nordjylland-store-spoergsmaal-paa-kulturomraadet-i-2027-her-er-de-stoerste-af-dem/6295758?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Thu, 31 Dec 2026 04:31:48 Z",
+  "guid": "b6e75fca-6472-4a01-bf1a-9a19f271d7ac",
+  "category": "Kultur"
  },
  {
-  "title": "Farvel til den dyre torsk: Her sælger de 6000 østers",
-  "description": "<p>Glem alt om kongens nytårstale.</p><p>Hvis du vil måle pulsen på årets sidste festdag i Nordjylland, skal du stille dig ud på fortovet i Hjørring.</p><p>– Vi kører med 180 kilometer i timen. Det er vores højtid det her, lyder det fra Klaus Anker Jensen ved fiskebutikken Fisk er Godt.</p> <h2>300 kilo hummerhaler i sving</h2><p>Ifølge Klaus Anker Jensen overgik butikken allerede sidste års omsætning 28. december, og i dagene omkring nytår har butikken omkring 400-500 kunder om dagen. </p><p>Omsætningen kommer dog ikke alene fra den klassiske nytårstorsk, der lægges i kurven. Den hvide fisk er nemlig blevet en kostbar herre. </p><p>Per 16. december blev lystfiskeri efter torsk forbudt i Kattegat som følge af en aftale ved EU. I aftalen får erhvervsfiskere en såkaldt bifangskvote på 23 tons imod de 72 tons, der tidligere har været tilladt.</p> <p>Kvoterne har ifølge Danmarks Fiskeriforening været med til at skyde priserne i vejret.</p><p>Hos Hanstholm Fisk og Skaldyr skal man for eksempel slippe 395 kroner for et enkelt kilo torskefilet op til nytår imod de 345 kroner, det kostede inden jul.</p><p>– Folk må gøre op med sig selv, om de synes, torsken er dyr i år. Men jeg kan sige så meget, at den har været udsolgt hver eneste dag, fortæller Klaus Anker Jensen.</p> <h2>Tv-kokke vinder frem</h2><p>Det er ikke småting, der skal langes over disken. Knap 300 kilo hummerhaler, 1.260 kammuslinger og svimlende 6.000 østers er blevet solgt.</p><p>Ifølge Klaus Anker Jensen henter danskerne inspiration fra, hvad der ruller over skærmen hjemme i stuerne jos TV-kokkene.</p><p>– Jeg er egentlig ligeglad med, hvad folk spiser – så længe de spiser fisk, siger han.</p><p>Og heldigvis for Klaus, pakker kunderne forskellige alverdens fisk i kurven. </p><p>– I gamle dage spiste man jo torsk, men i år har vi købt pigvar. Vi synes, fladfisk er en bedre spise – selvom torsken har fået sit eget nytårsnavn, siger Brian Sørensen fra Hjørring.</p>",
-  "link": "https://www.tv2nord.dk/hjoerring/farvel-til-den-dyre-torsk-her-saelger-de-6000-osters-122e5",
-  "published": "Wed, 30 Dec 26 15:19:00 +0100",
-  "guid": "https://www.tv2nord.dk/hjoerring/farvel-til-den-dyre-torsk-her-saelger-de-6000-osters-122e5",
-  "category": "No category"
+  "title": "Samme vej til arbejde. Omkring 3.400 kroner mere i skat",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/erhverv/samme-vej-til-arbejde-omkring-3-400-kroner-mere-i-skat/6299329?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Thu, 31 Dec 2026 04:15:51 Z",
+  "guid": "74e4e497-9dac-4111-81a8-6eba992febdd",
+  "category": "Erhverv"
  },
  {
-  "title": "Tripple til Flemming Jensen",
-  "description": "<p>Tre sejre og to andenpladser som kusk og endnu en sejr som træner skræppede godt i kassen. </p><p>Flemming Jernsen lagde ud med sejre til Eileen Edwards og Marianne Banker, samt en andenplads til Ingmar Banker. I 9. løb var det så Showmans tur.</p> <p>Trods de mange sejre og 158.000 præmiepenge denne aften, løber begejstringen aldrig helt af med den erfarne travtræner.</p> <p>I hurtigklassen havde Jeppe Juel på forhånd lagt op til sejr, men hans hest Daniel Hazelaar måtte nøjes med tredjepladsen efter Lonesomerider, der også blev slået, nemlig af Just Hans fra Flemming Jensens stald, som dog blev styret fra sulkyen af Casper M. Nielsen.</p> <p>I årets sidste løb på Aalborg Væddeløbsbane tog ungdommen over.</p> <p>Kometen Patrick Larsen havde en helt god dag i Aalborg. Sejr i sidste løb og en andenplads efter Showman i tre starter lover ganske godt for den unge nordjyde forud for den kommende sæson. Her er sammendraget fra de sidste 7 løb fra Winter Burst på Spar Nord Arena.</p>",
-  "link": "https://www.tv2nord.dk/aalborg/tripple-til-flemming-jensen-efc0e",
-  "published": "Wed, 30 Dec 26 14:17:00 +0100",
-  "guid": "https://www.tv2nord.dk/aalborg/tripple-til-flemming-jensen-efc0e",
-  "category": "No category"
+  "title": "Duedahl om sundhedsvæsenets største udfordring i 2027: - Vi er alt for mange, der kæmper om de samme",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/samfund/duedahl-om-sundhedsvaesenets-stoerste-udfordring-i-2027-vi-er-alt-for-mange-der-kaemper-om-de-samme/6299251?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Thu, 31 Dec 2026 04:11:47 Z",
+  "guid": "1563c642-096e-4473-9123-4985efb7a499",
+  "category": "Samfund"
  },
  {
-  "title": "Stol driller trafikken på E45",
-  "description": "<p>Bilister på E45 mellem Flauenskjold og Sæby S. i nordgående retning skal i øjeblikket passe på.</p><p>Der ligger nemlig en stol i højre spor på strækningen. </p><p>Det skriver Vejdirektoratet på deres <a href=\"https://trafikkort.vejdirektoratet.dk/index.html\">trafikkort</a>. </p>",
-  "link": "https://www.tv2nord.dk/kort-nyt/frederikshavn/stol-driller-trafikken-pa-e45-37485",
-  "published": "Wed, 30 Dec 26 13:58:00 +0100",
-  "guid": "https://www.tv2nord.dk/kort-nyt/frederikshavn/stol-driller-trafikken-pa-e45-37485",
-  "category": "No category"
+  "title": "Året der gik: Her er de største nordjyske sportspræstationer",
+  "description": "2026 har budt på flere store nordjyske sportsøjeblikke og store præstationer. Her kommer Nordjyskes bud på en top 10-liste over de største præstationer",
+  "link": "https://nordjyske.dk/nyheder/sport/aaret-der-gik-her-er-de-stoerste-nordjyske-sportspraestationer/6289971?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Thu, 31 Dec 2026 04:03:53 Z",
+  "guid": "08d5c529-791b-4757-b03d-73627e481303",
+  "category": "Sport"
  },
  {
   "title": "Engang gik Løkken i dvale om vinteren, men så vækkede en lille gruppe surfere feriebyen til live",
@@ -262,6 +310,14 @@
   "published": "Wed, 30 Dec 2026 18:00:44 Z",
   "guid": "23a3ccc5-ce37-4ec7-ac90-a808edb81ab9",
   "category": "Nyheder"
+ },
+ {
+  "title": "Personpåkørsel stopper togtrafik mellem Aalborg og Skørping",
+  "description": "",
+  "link": "https://nordjyske.dk/nyheder/trafik/personpaakoersel-stopper-togtrafik-mellem-aalborg-og-skoerping/6300333?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
+  "published": "Thu, 31 Dec 2026 09:50:38 Z",
+  "guid": "461ce210-9b67-4861-858d-6c95eb663e53",
+  "category": "Trafik"
  },
  {
   "title": "Lunten brænder en meter på ét sekund: Fyrværkere advarer mod livsfarlig bombe",
@@ -358,61 +414,5 @@
   "published": "Wed, 30 Dec 2026 04:06:48 Z",
   "guid": "3e993c1f-2ffc-4d17-a6c2-03f628959fce",
   "category": "Samfund"
- },
- {
-  "title": "Hjørring i 2026: Tag vores quiz og se, hvor godt du har fulgt med",
-  "description": "",
-  "link": "https://nordjyske.dk/nyheder/hjoerring/hjoerring-i-2026-tag-vores-quiz-og-se-hvor-godt-du-har-fulgt-med/6280682?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Wed, 30 Dec 2026 04:00:47 Z",
-  "guid": "79c0ccb9-e9e3-408a-991c-ee76b9e544c5",
-  "category": "Hjørring"
- },
- {
-  "title": "Infernal sørgede for at Skråen hoppede ind i 2027",
-  "description": "",
-  "link": "https://nordjyske.dk/nyheder/kultur/infernal-soergede-for-at-skraaen-hoppede-ind-i-2027/6299819?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Wed, 30 Dec 2026 10:52:33 Z",
-  "guid": "ef9006af-52b3-408a-0feb-08df6294707d",
-  "category": "Kultur"
- },
- {
-  "title": "Pirates var på vej mod nyt nederlag, men så blev alt vendt på hovedet: Det er et godt pejlemærke",
-  "description": "Aalborg Pirates vendte 0-2 og et truende nederlag til en 3-2-sejr i andendagsgildet mod Frederikshavn White Hawks",
-  "link": "https://nordjyske.dk/nyheder/sport/pirates-var-paa-vej-mod-nyt-nederlag-men-saa-blev-alt-vendt-paa-hovedet-det-er-et-godt-pejlemaerke/6299569?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Tue, 29 Dec 2026 21:58:19 Z",
-  "guid": "b310b826-bf60-4fd3-a648-5ce6bffbbead",
-  "category": "Sport"
- },
- {
-  "title": "Efter lukning af Carlsens Hotel: Naboer, havn og turistchef hepper på genåbning",
-  "description": "Hotel på særlig placering på udsigtspunkt over Vesterø Havn betyder meget for Læsø",
-  "link": "https://nordjyske.dk/nyheder/laesoe/efter-lukning-af-carlsens-hotel-naboer-havn-og-turistchef-hepper-paa-genaabning/6293854?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Tue, 29 Dec 2026 18:02:47 Z",
-  "guid": "6c293024-e977-4659-b7d5-75f58f9c4523",
-  "category": "Læsø"
- },
- {
-  "title": "Vendsyssel henter ny forsvarsgeneral",
-  "description": "Vendsyssel FF fortsætter oprustningen frem mod forårets kamp for overlevelse i 1. division. Denne gang henter man det, der ligner en ny forsvarsgeneral",
-  "link": "https://nordjyske.dk/nyheder/sport/nordjyske-erfarer-vendsyssel-henter-rutineret-stopper/6299274?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Tue, 29 Dec 2026 14:19:25 Z",
-  "guid": "faeaefe1-2ac2-4166-8bf4-67c96db74aca",
-  "category": "Sport"
- },
- {
-  "title": "Før var de rivaler i bokseringen - nu hjælper Victor sin tidligere modstander mod OL",
-  "description": "De har stået over for hinanden tre gange i bokseringen. Alle tre gange var Victor Danielsen den stærkeste, men nu skal han i stedet hjælpe sin tidligere konkurrent til OL i 2028.",
-  "link": "https://nordjyske.dk/nyheder/aalborg/foer-var-de-rivaler-i-bokseringen-nu-hjaelper-victor-sin-tidligere-modstander-mod-ol/6297724?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Tue, 29 Dec 2026 14:02:48 Z",
-  "guid": "167b6126-787d-46c3-8aab-08df6260cf43",
-  "category": "Aalborg"
- },
- {
-  "title": "Året, der gik i Brønderslev: Tag quizzen og se, hvor godt du har fulgt med i 2026",
-  "description": "",
-  "link": "https://nordjyske.dk/nyheder/broenderslev/aaret-der-gik-i-broenderslev-tag-quizzen-og-se-hvor-godt-du-har-fulgt-med-i-2026/6280693?utm_source=nyheder&utm_medium=rss&utm_campaign=nyheder",
-  "published": "Tue, 29 Dec 2026 12:32:34 Z",
-  "guid": "80be1fe2-d06a-4e3e-9a91-7ff4fa6cf74d",
-  "category": "Brønderslev"
  }
 ]
